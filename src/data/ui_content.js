@@ -1,8 +1,8 @@
 export const penelitiInfo = {
     nama: "Arpan Maulana",
     email: "arpan.maulanaan@gmail.com",
-    peran: "Peneliti & Pengembang Instrumen R&D",
-    bidang: "Program Studi Ilmu Al-Qur'an dan Tafsir (IAT)",
+    peran: "Peneliti & Pengembang Instrumen DDR Tipe 1",
+    bidang: "Jurusan Ilmu Al-Qur’an dan Tafsir (IAT)",
     kajian: "Kajian Qawa'id al-Tafsir — Bab Al-Dhama'ir (Dr. Khalid bin Utsman al-Sabt)",
     catatanValidasi: "Seluruh rujukan halaman dan kutipan ulama merujuk pada kitab Qawa'id al-Tafsir Jam'an wa Dirasatan dan terus diverifikasi bersama dosen pembimbing."
   };
@@ -11,19 +11,19 @@ export const penelitiInfo = {
     judul: "Definisi Al-Dhamir (الضَّمَائِر)",
     arab: "الضَّمَائِرُ جَمْعُ ضَمِيرٍ، وَهُوَ عِنْدَ النُّحَاةِ مَا دَلَّ عَلَى مُتَكَلِّمٍ كَـ (أَنَا)، أَوْ مُخَاطَبٍ كَـ (أَنْتَ)، أَوْ غَائِبٍ كَـ (هُوَ).",
     penjelasan: "Secara istilah nahwu, dhamir adalah kata ganti yang menunjukkan pembicara (mutakallim), lawan bicara (mukhathab), atau pihak ketiga (gha'ib). Dalam Qawa'id at-Tafsir, ketepatan menentukan tempat kembalinya dhamir (marja') sangat menentukan validitas produk penafsiran.",
-    rujukan: ["Al-Mu'jam al-Wasith, madah: ضم, 1/544", "Mu'jam al-I'rab wa al-Imla': 257-262"],
+    rujukan: ["Al-Mu'jam al-Wasith, madah: ضمر, 1/544", "Mu'jam al-I'rab wa al-Imla': 257-262"],
     halaman: "399",
     langkah_penggunaan: [
       {
-        judul: "1. Eksplorasi 9 Kaidah & Ayat",
+        judul: "Eksplorasi 9 Kaidah & Ayat",
         deskripsi: "Buka menu '9 Kaidah' untuk membaca kerangka teori utuh, atau langsung ke 'Peta Ayat' untuk memilih ayat yang ingin dibedah."
       },
       {
-        judul: "2. Analisis Kurva & Jalur Rujukan",
+        judul: "Analisis Kurva & Jalur Rujukan",
         deskripsi: "Amati garis lengkung panah dari Dhamir menuju Marja'-nya. Bandingkan argumen ulama pada ayat yang memiliki lebih dari satu pendekatan."
       },
       {
-        judul: "3. Inspeksi I'rab & Uji Pemahaman",
+        judul: "Inspeksi I'rab & Uji Pemahaman",
         deskripsi: "Ketuk kata bahasa Arab (bergaris bawah titik-titik atau berwarna) di kanvas untuk melihat i'rab, lalu uji pemahaman di menu 'Latihan'."
       }
     ]
@@ -52,7 +52,7 @@ export const penelitiInfo = {
       istilah: "Mudhaf & Mudhaf Ilayh",
       arab: "الْمُضَافُ وَالْمُضَافُ إِلَيْهِ",
       arti: "Susunan dua kata benda yang digabungkan (idhafah), di mana kata pertama (mudhaf) menjadi pokok pembicaraan dan disandarkan pada kata kedua (mudhaf ilayh).",
-      contoh: "Susunan نِعْمَةَ اللَّهِ (nikmat Allah) pada QS. Ibrahim: 34."
+      contoh: "Susunan نِعْمَتَ اللَّهِ (nikmat Allah) pada QS. Ibrahim: 34."
     },
     {
       istilah: "Siyaq al-Kalam",
@@ -116,12 +116,12 @@ export const penelitiInfo = {
       id: "Q2",
       kaidahId: "k2",
       kaidahTerkait: "Kaidah 2 • Dhamir Setelah Idhafah",
-      kutipanArab: "﴿ وَإِن تَعُدُّوا نِعْمَةَ اللَّهِ لَا تُحْصُوهَا ﴾ [إبراهيم: ٣٤]",
-      soal: "Apabila dalam satu ayat terdapat susunan Mudhaf dan Mudhaf Ilayh seperti نِعْمَةَ اللَّهِ, ke manakah hukum asal kembalinya dhamir setelahnya?",
+      kutipanArab: "﴿ وَإِن تَعُدُّوا نِعْمَتَ اللَّهِ لَا تُحْصُوهَا ﴾ [إبراهيم: ٣٤]",
+      soal: "Apabila dalam satu ayat terdapat susunan Mudhaf dan Mudhaf Ilayh seperti نِعْمَتَ اللَّهِ, ke manakah hukum asal kembalinya dhamir setelahnya?",
       pilihan: [
         {
           kode: "A",
-          teks: "Kembali kepada Mudhaf (نِعْمَةَ) karena ia berstatus sebagai pokok pembicaraan utama dalam kalimat.",
+          teks: "Kembali kepada Mudhaf (نِعْمَتَ) karena ia berstatus sebagai pokok pembicaraan utama dalam kalimat.",
           alasan: "Tepat sekali: dalam struktur idhafah, mudhaf adalah al-muhaddats 'anhu (pokok bahasan), sedangkan mudhaf ilayh berfungsi sebagai pengkhusus."
         },
         {
@@ -137,7 +137,7 @@ export const penelitiInfo = {
         {
           kode: "D",
           teks: "Kembali kepada konteks kalimat sebelumnya tanpa terikat pada susunan Mudhaf maupun Mudhaf Ilayh.",
-          alasan: "Kurang tepat: rujukan tekstual (نِعْمَةَ) sudah tersedia secara eksplisit dan jelas di dalam ayat yang sama."
+          alasan: "Kurang tepat: rujukan tekstual (نِعْمَتَ) sudah tersedia secara eksplisit dan jelas di dalam ayat yang sama."
         }
       ],
       jawabanBenar: "A",
@@ -327,7 +327,7 @@ export const penelitiInfo = {
         }
       ],
       jawabanBenar: "D",
-      pembahasan: "Berdasarkan Kaidah ke-7, dhamir gha'ib terkadang kembali kepada sesuatu yang tidak disebutkan secara eksplisit (ghayr madzkur), sebagaimana yang ditafsirkan oleh konteks pembicaraan (siyaq al-kalam)."
+      pembahasan: "Berdasarkan Kaidah ke-7, dhamir gha'ib terkadang kembali kepada sesuatu yang tidak disebutkan secara eksplisit (gayr malfūẓ bih), sebagaimana yang ditafsirkan oleh konteks pembicaraan (siyaq al-kalam)."
     },
     {
       id: "Q9",

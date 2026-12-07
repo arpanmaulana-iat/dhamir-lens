@@ -1,5 +1,6 @@
 export function bootManuscriptUI() {
   if (typeof document === "undefined") return;
+  if (typeof window !== "undefined") window.__dlCleanup?.();
 
   ["dl-theme-fab", "dl-menu-btn", "dl-scrim", "dl-drawer", "dl-quick-dock", "dl-top-btn"].forEach((id) => {
     const old = document.getElementById(id);
@@ -18,7 +19,7 @@ export function bootManuscriptUI() {
   let arabGap = localStorage.getItem(K_GAP) || "standar";
   let focusOn = localStorage.getItem(K_FOCUS) === "on";
 
-  const THEME_COLORS = { kertas: "#FBF6EC", sepia: "#F3E8D1", zamrud: "#031915" };
+  const THEME_COLORS = { kertas: "#FFFFFF", sepia: "#EFE1C4", zamrud: "#031915" };
 
   const triggerResize = () => {
     setTimeout(() => window.dispatchEvent(new Event("resize")), 80);
@@ -49,7 +50,7 @@ export function bootManuscriptUI() {
     localStorage.setItem(K_FOCUS, focusOn ? "on" : "off");
     updateMetaTheme(theme);
 
-    document.querySelectorAll("[data-dl-theme]").forEach((el) => {
+    [...document.querySelectorAll("[data-dl-theme]"), ...quickDock.querySelectorAll("[data-dl-theme]"), ...drawer.querySelectorAll("[data-dl-theme]")].forEach((el) => {
       el.classList.toggle("active", el.getAttribute("data-dl-theme") === theme);
     });
     document.querySelectorAll("[data-dl-scale]").forEach((el) => {
@@ -63,7 +64,7 @@ export function bootManuscriptUI() {
     });
     const fBtn = document.getElementById("dl-focus-btn");
     if (fBtn) {
-      fBtn.textContent = focusOn ? "✓ Mode Fokus Kanvas: Aktif" : "⤢ Mode Fokus Kanvas: Nonaktif";
+      fBtn.innerHTML = focusOn ? '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" y1="10" x2="21" y2="3"/><line x1="3" y1="21" x2="10" y2="14"/></svg><span>Mode Fokus Kanvas: Aktif</span>' : '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg><span>Mode Fokus Kanvas (Desktop)</span>';
     }
     triggerResize();
   };
@@ -82,17 +83,16 @@ export function bootManuscriptUI() {
     const hdr = document.querySelector("header");
     if (hdr) {
       if (menuBtn.parentNode !== hdr) hdr.appendChild(menuBtn);
+      const inner = hdr.querySelector(":scope > div");
+      if (inner && quickDock.parentNode !== inner) {
+        inner.appendChild(quickDock);
+        applyAll();
+      }
       return true;
     }
     return false;
   };
-  if (!mountMenuInHeader()) {
-    const obs = new MutationObserver(() => {
-      if (mountMenuInHeader()) obs.disconnect();
-    });
-    obs.observe(document.body, { childList: true, subtree: true });
-    setTimeout(() => { mountMenuInHeader(); obs.disconnect(); }, 2500);
-  }
+  // mountMenuInHeader dipanggil setelah quickDock terdefinisi
 
   // Ikon SVG bersih untuk Drawer
   const svgIcon = (path) =>
@@ -142,7 +142,7 @@ export function bootManuscriptUI() {
         <div class="dl-sec-title">Tema Manuskrip</div>
         <div class="dl-swatches">
           <button type="button" class="dl-sw" data-dl-theme="kertas" aria-label="Tema Kertas">
-            <span class="dl-sw-dot" style="background:linear-gradient(135deg,#FFFDF8 50%,#0F5C4A 50%)"></span>
+            <span class="dl-sw-dot" style="background:linear-gradient(135deg,#FFFFFF 50%,#0D5C4B 50%)"></span>
             <span>Kertas</span>
           </button>
           <button type="button" class="dl-sw" data-dl-theme="sepia" aria-label="Tema Sepia">
@@ -176,13 +176,23 @@ export function bootManuscriptUI() {
           <button type="button" class="dl-pill" data-dl-gap="lega">Lega</button>
           <button type="button" class="dl-pill" data-dl-gap="ekstra">Sangat Lega</button>
         </div>
-        <button type="button" class="dl-action-btn" id="dl-focus-btn">⤢ Mode Fokus Kanvas: Nonaktif</button>
+        <button type="button" class="dl-action-btn" id="dl-focus-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg><span>Mode Fokus Kanvas (Desktop)</span></button>
       </div>
 
       <div>
         <div class="dl-sec-title">Alat Akademik</div>
-        <button type="button" class="dl-action-btn" id="dl-next-unanswered">⚡ Lompat ke Soal Belum Dijawab</button>
-        <button type="button" class="dl-action-btn" id="dl-print-btn">🖨 Cetak / Simpan PDF (Catatan &amp; Rapor)</button>
+        <button type="button" class="dl-action-btn" id="dl-next-unanswered"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;color:var(--dl-gold)"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Lompat ke Soal Belum Dijawab</span></button>
+        <button type="button" class="dl-action-btn" id="dl-print-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;color:var(--dl-gold)"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg><span>Cetak / Simpan PDF (Catatan &amp; Rapor)</span></button>
+      </div>
+
+      <div>
+        <div class="dl-sec-title">Pintasan Keyboard (Desktop)</div>
+        <div class="dl-kbd-grid">
+          <span><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> Ganti Tema</span>
+          <span><kbd>F</kbd> Mode Fokus</span>
+          <span><kbd>←</kbd><kbd>→</kbd> Pindah Ayat</span>
+          <span><kbd>V</kbd> Mode Uji Panah</span>
+        </div>
       </div>
 
       <div class="dl-info-box">
@@ -191,7 +201,7 @@ export function bootManuscriptUI() {
         Dr. Khālid bin ‘Uṡmān al-Sabt<br>
         Cet. Dār Ibn ‘Affān (1421 H / 2000 M), Jilid I, hlm. 398–419.<br><br>
         <b>Peneliti:</b> Arpan Maulana (1231030055)<br>
-        Prodi Ilmu Al-Qur’an dan Tafsir (IAT)<br>
+        Jurusan Ilmu Al-Qur’an dan Tafsir (IAT)<br>
         Fakultas Ushuluddin • UIN Sunan Gunung Djati Bandung
       </div>
     </div>
@@ -201,10 +211,12 @@ export function bootManuscriptUI() {
   const quickDock = document.createElement("div");
   quickDock.id = "dl-quick-dock";
   quickDock.className = "dl-quick-dock";
+  quickDock.setAttribute("role", "group");
+  quickDock.setAttribute("aria-label", "Pilih Tema Tampilan");
   quickDock.innerHTML = `
-    <button type="button" class="dl-qbtn" data-dl-theme="kertas" aria-label="Pilih Tema Kertas">☀ Kertas</button>
-    <button type="button" class="dl-qbtn" data-dl-theme="sepia" aria-label="Pilih Tema Sepia">📜 Sepia</button>
-    <button type="button" class="dl-qbtn" data-dl-theme="zamrud" aria-label="Pilih Tema Zamrud">☾ Zamrud</button>
+    <button type="button" class="dl-qbtn" data-dl-theme="kertas" aria-label="Pilih Tema Kertas"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><span>Kertas</span></button>
+    <button type="button" class="dl-qbtn" data-dl-theme="sepia" aria-label="Pilih Tema Sepia"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h12a2 2 0 0 0 2-2v-2H10v2a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v3h4"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/></svg><span>Sepia</span></button>
+    <button type="button" class="dl-qbtn" data-dl-theme="zamrud" aria-label="Pilih Tema Zamrud"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><span>Zamrud</span></button>
   `;
 
   // 4. Tombol Kembali ke Atas (Back to Top)
@@ -219,8 +231,15 @@ export function bootManuscriptUI() {
 
   document.body.appendChild(scrim);
   document.body.appendChild(drawer);
-  document.body.appendChild(quickDock);
-  document.body.appendChild(topBtn);
+    document.body.appendChild(topBtn);
+
+  if (!mountMenuInHeader()) {
+    const obs = new MutationObserver(() => {
+      if (mountMenuInHeader()) obs.disconnect();
+    });
+    obs.observe(document.body, { childList: true, subtree: true });
+    setTimeout(() => { mountMenuInHeader(); obs.disconnect(); }, 2500);
+  }
 
   const setOpen = (on) => {
     drawer.classList.toggle("open", on);
@@ -248,9 +267,8 @@ export function bootManuscriptUI() {
   menuBtn.addEventListener("click", () => setOpen(true));
   scrim.addEventListener("click", () => setOpen(false));
   drawer.querySelector("#dl-drawer-close").addEventListener("click", () => setOpen(false));
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") setOpen(false);
-  });
+  const onKeyDown = (e) => { if (e.key === "Escape") setOpen(false); };
+  document.addEventListener("keydown", onKeyDown);
 
   drawer.querySelectorAll("[data-dl-tab]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -260,9 +278,16 @@ export function bootManuscriptUI() {
     });
   });
 
-  document.querySelectorAll("[data-dl-theme]").forEach((btn) => {
-    btn.addEventListener("click", () => { theme = btn.getAttribute("data-dl-theme"); applyAll(); });
-  });
+  const bindThemeBtn = (btn) => {
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      theme = btn.getAttribute("data-dl-theme");
+      applyAll();
+    });
+  };
+  drawer.querySelectorAll("[data-dl-theme]").forEach(bindThemeBtn);
+  quickDock.querySelectorAll("[data-dl-theme]").forEach(bindThemeBtn);
   drawer.querySelectorAll("[data-dl-scale]").forEach((btn) => {
     btn.addEventListener("click", () => { arabScale = btn.getAttribute("data-dl-scale"); applyAll(); });
   });
@@ -293,9 +318,24 @@ export function bootManuscriptUI() {
   });
 
   topBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
-  window.addEventListener("scroll", () => {
-    topBtn.classList.toggle("show", window.scrollY > 360);
-  }, { passive: true });
+  const onScroll = () => { topBtn.classList.toggle("show", window.scrollY > 360); };
+  window.addEventListener("scroll", onScroll, { passive: true });
+
+  window.__dlSetTheme = (t) => {
+    if (THEME_COLORS[t]) {
+      theme = t;
+      applyAll();
+    }
+  };
+  window.__dlToggleFocus = () => {
+    focusOn = !focusOn;
+    applyAll();
+  };
+
+  window.__dlCleanup = () => {
+    document.removeEventListener("keydown", onKeyDown);
+    window.removeEventListener("scroll", onScroll);
+  };
 
   // 5. Kolofon Akademik Lengkap Prodi IAT di Footer
   const addBar = () => {
@@ -308,7 +348,7 @@ export function bootManuscriptUI() {
         f.appendChild(d);
       }
       d.textContent =
-        "✦ Program Studi Ilmu Al-Qur’an dan Tafsir (IAT) • Fakultas Ushuluddin • UIN Sunan Gunung Djati Bandung • Korpus: Qawā‘id al-Tafsīr (Dr. Khālid al-Sabt, Cet. Dār Ibn ‘Affān, Jilid I, hlm. 398–419) ✦";
+        "✦ Jurusan Ilmu Al-Qur’an dan Tafsir (IAT) • Fakultas Ushuluddin • UIN Sunan Gunung Djati Bandung • Korpus: Qawā‘id al-Tafsīr (Dr. Khālid al-Sabt, Cet. Dār Ibn ‘Affān, Jilid I, hlm. 398–419) ✦";
     }
   };
   setTimeout(addBar, 250);

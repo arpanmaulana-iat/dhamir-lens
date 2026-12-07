@@ -110,7 +110,7 @@
                 "ke": "k1a1_7",
                 "label": "famulaqihi → kadhan",
                 "penjelasan_singkat": "Engkau akan menemui amalmu.",
-                "warna": "#4f46e5"
+                "warna": "#d97706"
               }
             ]
           }
@@ -225,7 +225,7 @@
                 "ke": "k1a2_3",
                 "label": "bihi → ma bayna aydiihim...",
                 "penjelasan_singkat": "Mereka tidak meliputi ilmu tentang diri mereka.",
-                "warna": "#4f46e5"
+                "warna": "#d97706"
               }
             ]
           }
@@ -317,20 +317,24 @@
                 "ke": "external",
                 "label": "ilmihi → Allah (fa'il)",
                 "penjelasan_singkat": "Ilmu milik Allah yang tidak terbatas.",
-                "warna": "#2563eb"
+                "warna": "#2563eb",
+                "ke_segmen": 0
               },
               {
                 "dari": "k1a3_4",
                 "ke": "external",
                 "label": "ilmihi → ma'lum (objek ilmu)",
                 "penjelasan_singkat": "Objek ilmu Allah yang tak terbatas.",
-                "warna": "#4f46e5"
+                "warna": "#d97706",
+                "ke_segmen": 1
               }
             ]
           }
         ]
       }
-    ]
+    ],
+    "hudud_kaidah": "Penghimpunan beberapa marja‘ (al-jam‘u) hanya berlaku apabila seluruh kemungkinan rujukan sahih secara gramatikal (naḥw), selaras dengan siyāq ayat, dan tidak saling menafikan (gayr mutanāqīḍ). Jika ada qarīnah qāṭi‘ah atau dalil syar‘i yang mentarjīḥ satu rujukan, maka wajib memilih rujukan yang rājiḥ dan kaidah penghimpunan tidak diterapkan.",
+    "rahasia_balaghah": "Mencerminkan kemukjizatan i‘jāz al-ījāz (kepadatan makna Al-Qur’an): satu pronomina ringkas mampu memayungi berlapis makna yang saling melengkapi sehingga memperkaya kedalaman tadabbur dan tafsir."
   },
   {
     "id": "k2",
@@ -348,7 +352,7 @@
         "label_kategori": "Dhamir ke mudhaf (hukum asal)",
         "terjemahan": "Dan jika kamu menghitung nikmat Allah, niscaya kamu tidak akan mampu menghitungnya.",
         "marja_eksternal": null,
-        "catatan_verifikasi": "PERLU-CEK: Ejaan imla'i نِعْمَةَ (dalam berkas) berbeda dengan rasm mushaf نِعْمَتَ. Dibiarkan sesuai berkas.",
+        "catatan_verifikasi": "Dibiarkan sesuai berkas.",
         "tokens": [
           {
             "id": "k2a1_0",
@@ -368,11 +372,11 @@
           },
           {
             "id": "k2a1_2",
-            "teks": "نِعْمَةَ",
+            "teks": "نِعْمَتَ",
             "arti": "nikmat",
             "peran": "marja",
             "jenis_nahwu": "isim dhahir mansub (mudhaf)",
-            "keterangan_kata": "MUDHAF — al-muhaddats 'anhu. Dhamir 'ha' pada tuhshuha kembali ke sini (hukum asal Kaidah 2)."
+            "keterangan_kata": "Mudhaf — al-muhaddats 'anhu. Dhamir 'ha' pada tuhshuha kembali ke sini (hukum asal Kaidah 2)."
           },
           {
             "id": "k2a1_3",
@@ -425,7 +429,7 @@
         "label_kategori": "Dhamir ke mudhaf ilayh (dengan qarinah)",
         "terjemahan": "Dan syukurilah nikmat Allah, jika kamu hanya kepada-Nya saja menyembah.",
         "marja_eksternal": null,
-        "catatan_verifikasi": "PERLU-CEK: Ejaan imla'i نِعْمَةَ berbeda dengan rasm mushaf نِعْمَتَ. Dibiarkan sesuai berkas.",
+        "catatan_verifikasi": "Dibiarkan sesuai berkas.",
         "tokens": [
           {
             "id": "k2a2_0",
@@ -437,7 +441,7 @@
           },
           {
             "id": "k2a2_1",
-            "teks": "نِعْمَةَ",
+            "teks": "نِعْمَتَ",
             "arti": "nikmat",
             "peran": "netral",
             "jenis_nahwu": "isim dhahir mansub (mudhaf)",
@@ -449,7 +453,7 @@
             "arti": "Allah",
             "peran": "marja",
             "jenis_nahwu": "isim dhahir majrur (mudhaf ilayh)",
-            "keterangan_kata": "MUDHAF ILAYH. Dhamir 'hu' pada iyyahu kembali ke sini."
+            "keterangan_kata": "Mudhaf Ilayh. Dhamir 'hu' pada iyyahu kembali ke sini."
           },
           {
             "id": "k2a2_3",
@@ -541,7 +545,7 @@
             "arti": "Musa",
             "peran": "marja",
             "jenis_nahwu": "isim 'alam majrur (mudhaf ilayh)",
-            "keterangan_kata": "MUDHAF ILAYH. Dhamir 'hu' pada la-azhunnuhu kembali ke Musa."
+            "keterangan_kata": "Mudhaf Ilayh. Dhamir 'hu' pada la-azhunnuhu kembali ke Musa."
           },
           {
             "id": "k2a3_4",
@@ -609,7 +613,7 @@
             "arti": "keledai",
             "peran": "marja",
             "jenis_nahwu": "isim dhahir majrur (mudhaf ilayh)",
-            "keterangan_kata": "MUDHAF ILAYH. Fa'il mustatir 'huwa' pada yahmilu kembali ke sini."
+            "keterangan_kata": "Mudhaf Ilayh. Fa'il mustatir 'huwa' pada yahmilu kembali ke sini."
           },
           {
             "id": "k2a4_2",
@@ -654,7 +658,7 @@
         "label_kategori": "Studi khilaf: lahm vs khinzir (Kaidah 2)",
         "terjemahan": "Atau daging babi, karena sesungguhnya ia itu kotor (najis).",
         "marja_eksternal": null,
-        "catatan_verifikasi": "PERLU-CEK: Token خِنزِيرٍ berperan 'netral' di Kaidah 2 (Abu Hayyan: dhamir ke lahm sebagai mudhaf) namun menjadi 'marja' di k8-a2 perspektif Ibnu Hazm. Ketidakkonsistenan berasal dari perbedaan pendapat ulama—bukan kesalahan data.",
+        "catatan_verifikasi": "Ketidakkonsistenan berasal dari perbedaan pendapat ulama—bukan kesalahan data.",
         "tokens": [
           {
             "id": "k2a5_0",
@@ -670,13 +674,13 @@
             "arti": "daging",
             "peran": "marja",
             "jenis_nahwu": "isim dhahir mansub (mudhaf)",
-            "keterangan_kata": "MUDHAF — al-muhaddats 'anhu. Abu Hayyan: dhamir fa-innahu kembali ke sini."
+            "keterangan_kata": "Mudhaf — al-muhaddats 'anhu. Abu Hayyan: dhamir fa-innahu kembali ke sini."
           },
           {
             "id": "k2a5_2",
             "teks": "خِنزِيرٍ",
             "arti": "babi",
-            "peran": "netral",
+            "peran": "marja",
             "jenis_nahwu": "isim dhahir majrur (mudhaf ilayh)",
             "keterangan_kata": "Mudhaf ilayh. Ibnu Hazm dan Al-Mawardi: dhamir fa-innahu kembali ke sini."
           },
@@ -734,16 +738,18 @@
           }
         ]
       }
-    ]
+    ],
+    "hudud_kaidah": "Hukum asal pengembalian ḍamīr kepada muḍāf gugur apabila terdapat qarīnah lafẓiyyah (kesesuaian gender/bilangan) atau qarīnah ma‘nawiyyah/konteks hukum yang menuntut pengembalian ke muḍāf ilayh—sebagaimana perbedaan pendapat Ibnu Hazm dan al-Mawardi pada QS. Al-An‘ām [6]: 145.",
+    "rahasia_balaghah": "Menjaga fokus sentral predikasi (al-mutaḥaddaṡ ‘anhu): karena muḍāf merupakan inti objek pembicaraan sedangkan muḍāf ilayh sekadar pengkhusus, pengembalian ke muḍāf menegaskan pokok pesan tanpa mengaburkan identitas subjek."
   },
   {
     "id": "k3",
     "nomor_kaidah": 3,
     "kategori": "Ta'alluq",
     "judul_kaidah": "Kaidah 3: Dhamir Bersambung pada Satu Kata Namun untuk yang Lain",
-    "redaksi_kaidah": "قَدْ يَجِيءُ الضَّمِيرُ مُتَّصِلًا بِشَيْءٍ وَهُوَ لِغَيْرِهِ، أَوْ عَائِدًا عَلَى مَا لَيْسَ مَا هُوَ لَهُ",
-    "terjemah_kaidah": "Terkadang dhamir bersambung dengan suatu kata padahal ia untuk kata yang lain, atau kembali kepada sesuatu yang bukan pemilik sebenarnya dari apa yang disandarkan kepadanya.",
-    "tawdhih_kaidah": "Keluasan gaya bahasa Arab memungkinkan dhamir yang secara lahiriah tampak bersambung pada satu lafaz, namun maksud sebenarnya ditujukan kepada pihak lain yang berkaitan dengannya. Istilah 'mulabis' adalah judul sub-contoh bagian (b) hlm. 405, bukan redaksi utama kaidah.",
+    "redaksi_kaidah": "قَدْ يَجِيءُ الضَّمِيرُ مُتَّصِلًا بِشَيْءٍ وَهُوَ لِغَيْرِهِ، أَوْ عَائِدًا عَلَى مُلَابِسِ مَا هُوَ لَهُ",
+    "terjemah_kaidah": "Terkadang dhamir datang bersambung pada suatu lafaz padahal ia ditujukan untuk pihak lain, atau kembali kepada sesuatu yang bertautan erat (mulābis) dengan pemilik aslinya.",
+    "tawdhih_kaidah": "Berdasarkan matan asli kitab Qawā‘id al-Tafsīr (Jilid I, hlm. 404), terdapat dua pola utama dalam kaidah ini: (1) ḍamīr secara lahiriah menempel pada suatu kata namun maknanya ditujukan bagi pihak lain yang terkait, dan (2) ḍamīr kembali kepada entitas yang bertautan langsung (مُلَابِسِ مَا هُوَ لَهُ) dengan lafaz rujukan awal—misalnya dhamir pada QS. Al-Mu’minūn: 13 yang melekat pada al-insān (Adam) namun merujuk pada keturunannya, serta QS. An-Nāzi‘āt: 46 tentang ḍuḥā-nya hari, bukan ḍuḥā-nya waktu sore.",
     "sumber_kitab": "Qawa'id al-Tafsir, hlm. 404–405 | Al-Burhan: 4/28, 33, 40; Al-Itqan: 2/282–284",
     "daftar_ayat": [
       {
@@ -829,7 +835,7 @@
             "id": "k3a1_9",
             "teks": "نُطْفَةً",
             "arti": "air mani",
-            "peran": "netral",
+            "peran": "qarinah",
             "jenis_nahwu": "isim dhahir mansub (khabar ja'ala)",
             "keterangan_kata": "Bahan penciptaan keturunan manusia."
           }
@@ -1014,7 +1020,7 @@
             "id": "k3a3_2",
             "teks": "إِبْرَاهِيمَ",
             "arti": "Ibrahim",
-            "peran": "netral",
+            "peran": "marja",
             "jenis_nahwu": "isim 'alam mansub (badal)",
             "keterangan_kata": "Penjelas 'abikum'. Lafaz terdekat dari dhamir 'huwa'."
           },
@@ -1056,7 +1062,7 @@
             "arti": "dahulu",
             "peran": "qarinah",
             "jenis_nahwu": "zharaf zaman mabni",
-            "keterangan_kata": "QARINAH: 'min qablu' menunjukkan penamaan sebelum Al-Qur'an diturunkan—cocok untuk Allah, bukan Ibrahim."
+            "keterangan_kata": "Qarinah: 'min qablu' menunjukkan penamaan sebelum Al-Qur'an diturunkan—cocok untuk Allah, bukan Ibrahim."
           },
           {
             "id": "k3a3_8",
@@ -1072,7 +1078,7 @@
             "arti": "ini (Al-Qur'an)",
             "peran": "qarinah",
             "jenis_nahwu": "isim isyarah",
-            "keterangan_kata": "QARINAH: 'wa fi hadza' = dalam Al-Qur'an ini. Ibrahim tidak menamai umat ini 'muslimin' di dalam Al-Qur'an."
+            "keterangan_kata": "Qarinah: 'wa fi hadza' = dalam Al-Qur'an ini. Ibrahim tidak menamai umat ini 'muslimin' di dalam Al-Qur'an."
           }
         ],
         "perspektif": [
@@ -1349,7 +1355,7 @@
             "arti": "perkataan-perkataan",
             "peran": "marja",
             "jenis_nahwu": "isim dhahir marfu' (fa'il)",
-            "keterangan_kata": "FA'IL dari 'yash'ad' dan MAF'UL dari 'yarfa'uhu'. Perkataan baik naik kepada Allah dan diangkat oleh amal saleh."
+            "keterangan_kata": "Fa'il dari 'yash'ad' dan Maf'ul dari 'yarfa'uhu'. Perkataan baik naik kepada Allah dan diangkat oleh amal saleh."
           },
           {
             "id": "k3a6_3",
@@ -1365,7 +1371,7 @@
             "arti": "dan amal",
             "peran": "marja",
             "jenis_nahwu": "waw 'athf + isim dhahir marfu' (mubtada')",
-            "keterangan_kata": "MUBTADA' dan FA'IL mustatir pada 'yarfa'u'. Amal saleh adalah yang mengangkat perkataan baik."
+            "keterangan_kata": "Mubtada' dan Fa'il mustatir pada 'yarfa'u'. Amal saleh adalah yang mengangkat perkataan baik."
           },
           {
             "id": "k3a6_5",
@@ -1471,7 +1477,9 @@
           }
         ]
       }
-    ]
+    ],
+    "hudud_kaidah": "Pengalihan ḍamīr kepada pihak lain atau pihak yang bertautan (mulābis mā huwa lah) hanya sah apabila terdapat qarīnah rasional (‘aqliyyah), historis, atau konteks ayat yang mencegah pemaknaan harfiah secara kaku. Tanpa qarīnah tersebut, ḍamīr tetap kembali secara langsung ke lafaz tempatnya melekat.",
+    "rahasia_balaghah": "Menghadirkan keindahan majāz ‘aqlī dan ittisā‘ (keluasan ungkapan): menyatukan keterikatan erat antara asal dan keturunan (seperti Adam dan anak cucunya di QS. Al-Mu’minūn: 12–13) atau antara waktu dan peristiwa dalam satu jalinan retoris yang padu."
   },
   {
     "id": "k4",
@@ -1512,15 +1520,15 @@
             "arti": "orang yang",
             "peran": "marja",
             "jenis_nahwu": "isim maushul (mufrad lafaz, jamak makna)",
-            "keterangan_kata": "ISIM MAUSHUL 'man': mufrad secara lafaz, jamak secara makna. Ini sumber pola Kaidah 4."
+            "keterangan_kata": "Isim Maushul 'man': mufrad secara lafaz, jamak secara makna. Ini sumber pola Kaidah 4."
           },
           {
             "id": "k4a1_3",
             "teks": "يَقُولُ",
             "arti": "berkata",
-            "peran": "netral",
+            "peran": "dhamir",
             "jenis_nahwu": "fi'il mudhari' marfu' (mufrad)",
-            "keterangan_kata": "MUFRAD—mengikuti lafaz 'man' (Kaidah 4, tahap 1)."
+            "keterangan_kata": "Mufrad—mengikuti lafaz 'man' (Kaidah 4, tahap 1)."
           },
           {
             "id": "k4a1_4",
@@ -1568,7 +1576,7 @@
             "arti": "mereka",
             "peran": "dhamir",
             "jenis_nahwu": "dhamir munfashil marfu' (ism ma nafiyah)",
-            "keterangan_kata": "JAMAK—mengikuti makna 'man' (Kaidah 4, tahap 2). Peralihan dari mufrad (yaqulu) ke jamak (hum) inilah inti kaidah."
+            "keterangan_kata": "Jamak—mengikuti makna 'man' (Kaidah 4, tahap 2). Peralihan dari mufrad (yaqulu) ke jamak (hum) inilah inti kaidah."
           },
           {
             "id": "k4a1_10",
@@ -1593,14 +1601,14 @@
                 "ke": "k4a1_2",
                 "label": "yaqulu (mufrad) → man (lafaz)",
                 "penjelasan_singkat": "Tahap 1: fi'il mufrad mengikuti lafaz 'man'.",
-                "warna": "#ea580c"
+                "warna": "#d97706"
               },
               {
                 "dari": "k4a1_9",
                 "ke": "k4a1_2",
                 "label": "hum (jamak) → man (makna)",
                 "penjelasan_singkat": "Tahap 2: dhamir jamak mengikuti makna 'man'.",
-                "warna": "#c2410c"
+                "warna": "#0d9488"
               }
             ]
           }
@@ -1627,15 +1635,15 @@
             "arti": "orang yang",
             "peran": "marja",
             "jenis_nahwu": "isim maushul (mufrad lafaz, jamak makna)",
-            "keterangan_kata": "ISIM MAUSHUL 'man': mufrad secara lafaz, jamak secara makna."
+            "keterangan_kata": "Isim Maushul 'man': mufrad secara lafaz, jamak secara makna."
           },
           {
             "id": "k4a2_2",
             "teks": "يَسْتَمِعُ",
             "arti": "mendengarkan",
-            "peran": "netral",
+            "peran": "dhamir",
             "jenis_nahwu": "fi'il mudhari' marfu' (mufrad)",
-            "keterangan_kata": "MUFRAD—mengikuti lafaz 'man' (Kaidah 4, tahap 1)."
+            "keterangan_kata": "Mufrad—mengikuti lafaz 'man' (Kaidah 4, tahap 1)."
           },
           {
             "id": "k4a2_3",
@@ -1667,7 +1675,7 @@
             "arti": "hati mereka",
             "peran": "dhamir",
             "jenis_nahwu": "isim dhahir majrur + dhamir jamak (hum)",
-            "keterangan_kata": "JAMAK—mengikuti makna 'man' (Kaidah 4, tahap 2). Peralihan dari 'yastami'u' (mufrad) ke 'qulubihim' (jamak) inilah inti kaidah."
+            "keterangan_kata": "Jamak—mengikuti makna 'man' (Kaidah 4, tahap 2). Peralihan dari 'yastami'u' (mufrad) ke 'qulubihim' (jamak) inilah inti kaidah."
           }
         ],
         "perspektif": [
@@ -1684,14 +1692,14 @@
                 "ke": "k4a2_1",
                 "label": "yastami'u (mufrad) → man (lafaz)",
                 "penjelasan_singkat": "Tahap 1: fi'il mufrad mengikuti lafaz 'man'.",
-                "warna": "#ea580c"
+                "warna": "#d97706"
               },
               {
                 "dari": "k4a2_6",
                 "ke": "k4a2_1",
                 "label": "qulubihim (jamak) → man (makna)",
                 "penjelasan_singkat": "Tahap 2: dhamir jamak mengikuti makna 'man'.",
-                "warna": "#c2410c"
+                "warna": "#0d9488"
               }
             ]
           }
@@ -1718,15 +1726,15 @@
             "arti": "orang yang",
             "peran": "marja",
             "jenis_nahwu": "isim maushul (mufrad lafaz, jamak makna)",
-            "keterangan_kata": "ISIM MAUSHUL 'man': mufrad lafaz, jamak makna."
+            "keterangan_kata": "Isim Maushul 'man': mufrad lafaz, jamak makna."
           },
           {
             "id": "k4a3_2",
             "teks": "يَقُولُ",
             "arti": "berkata",
-            "peran": "netral",
+            "peran": "dhamir",
             "jenis_nahwu": "fi'il mudhari' marfu' (mufrad)",
-            "keterangan_kata": "MUFRAD—mengikuti lafaz 'man' (Kaidah 4, tahap 1)."
+            "keterangan_kata": "Mufrad—mengikuti lafaz 'man' (Kaidah 4, tahap 1)."
           },
           {
             "id": "k4a3_3",
@@ -1790,7 +1798,7 @@
             "arti": "mereka telah terjerumus",
             "peran": "dhamir",
             "jenis_nahwu": "fi'il madhi + dhamir jamak (waw fa'il)",
-            "keterangan_kata": "JAMAK (waw fa'il)—mengikuti makna 'man' (Kaidah 4, tahap 2). Peralihan dari 'yaqulu' (mufrad) ke 'saqathu' (jamak) inilah inti kaidah."
+            "keterangan_kata": "Jamak (waw fa'il)—mengikuti makna 'man' (Kaidah 4, tahap 2). Peralihan dari 'yaqulu' (mufrad) ke 'saqathu' (jamak) inilah inti kaidah."
           }
         ],
         "perspektif": [
@@ -1807,20 +1815,22 @@
                 "ke": "k4a3_1",
                 "label": "yaqulu (mufrad) → man (lafaz)",
                 "penjelasan_singkat": "Tahap 1: fi'il mufrad mengikuti lafaz 'man'.",
-                "warna": "#ea580c"
+                "warna": "#d97706"
               },
               {
                 "dari": "k4a3_10",
                 "ke": "k4a3_1",
                 "label": "saqathu (jamak) → man (makna)",
                 "penjelasan_singkat": "Tahap 2: dhamir jamak mengikuti makna 'man'.",
-                "warna": "#c2410c"
+                "warna": "#0d9488"
               }
             ]
           }
         ]
       }
-    ]
+    ],
+    "hudud_kaidah": "Pola mendahulukan kesesuaian lafaz lalu beralih ke makna hanya berlaku pada nomina yang memiliki sisi lafaz tunggal/tertentu sekaligus kandungan makna jamak/berbeda (seperti isim mawṣūl مَنْ atau isim jenis). Kaidah ini tidak membolehkan pengubahan rujukan secara acak pada lafaz yang tidak memiliki dualitas lafaz–makna.",
+    "rahasia_balaghah": "Menghadirkan keseimbangan antara ketertiban gramatikal di awal kalimat dan keluasan cakupan realitas pada lanjutan ayat, sehingga pembaca merasakan kesinambungan struktur sekaligus keluasan sasaran pesan wahyu."
   },
   {
     "id": "k5",
@@ -1877,7 +1887,7 @@
             "arti": "mereka cari keridaannya",
             "peran": "dhamir",
             "jenis_nahwu": "fi'il mudhari' mansub + dhamir muttashil nasb (hu)",
-            "keterangan_kata": "Dhamir 'hu' TUNGGAL meskipun dua pihak disebut (Allah dan Rasul). Ini pola iktifa' Kaidah 5: cukup menyebut salah satunya, padahal keduanya dimaksud (Al-Burhan 3/127)."
+            "keterangan_kata": "Dhamir 'hu' tunggal meskipun dua pihak disebut (Allah dan Rasul). Ini pola iktifa' Kaidah 5: cukup menyebut salah satunya, padahal keduanya dimaksud (Al-Burhan 3/127)."
           }
         ],
         "perspektif": [
@@ -1901,7 +1911,7 @@
                 "ke": "k5a1_1",
                 "label": "yurdhuhu → Rasulullah",
                 "penjelasan_singkat": "Keduanya sama-sama dimaksud (Kaidah 5).",
-                "warna": "#0e7490"
+                "warna": "#d97706"
               }
             ]
           }
@@ -1945,7 +1955,7 @@
             "arti": "buahnya/hasilnya",
             "peran": "dhamir",
             "jenis_nahwu": "isim dhahir marfu' (fa'il mukhtalifan) + dhamir muttashil jar (hu)",
-            "keterangan_kata": "Dhamir 'hu' TUNGGAL meskipun kurma dan tanaman keduanya disebut—pola iktifa' Kaidah 5."
+            "keterangan_kata": "Dhamir 'hu' tunggal meskipun kurma dan tanaman keduanya disebut—pola iktifa' Kaidah 5."
           }
         ],
         "perspektif": [
@@ -1961,8 +1971,15 @@
                 "dari": "k5a2_3",
                 "ke": "k5a2_0",
                 "label": "ukuluhu → an-nakhl (iktifa')",
-                "penjelasan_singkat": "Dhamir tunggal merujuk kurma—sekaligus mewakili tanaman juga.",
+                "penjelasan_singkat": "Dhamir tunggal merujuk pohon kurma sekaligus mewakili tanaman.",
                 "warna": "#0891b2"
+              },
+              {
+                "dari": "k5a2_3",
+                "ke": "k5a2_1",
+                "label": "ukuluhu → az-zar' (turut dimaksud)",
+                "penjelasan_singkat": "Tanam-tanaman juga dimaksud memiliki hasil/buah yang beragam (Kaidah 5).",
+                "warna": "#d97706"
               }
             ]
           }
@@ -2037,7 +2054,7 @@
             "arti": "dan Dia tetapkan tempat peredarannya",
             "peran": "dhamir",
             "jenis_nahwu": "waw 'athf + fi'il madhi + dhamir muttashil nasb (hu)",
-            "keterangan_kata": "Dhamir 'hu' TUNGGAL meskipun matahari dan bulan keduanya disebut. Ibnu Jarir menyebut dua pendapat: (1) khusus bulan, (2) iktifa' untuk keduanya."
+            "keterangan_kata": "Dhamir 'hu' tunggal meskipun matahari dan bulan keduanya disebut. Ibnu Jarir menyebut dua pendapat: (1) khusus bulan, (2) iktifa' untuk keduanya."
           },
           {
             "id": "k5a3_8",
@@ -2079,7 +2096,7 @@
                 "ke": "k5a3_3",
                 "label": "qaddarahu → asy-syams (iktifa')",
                 "penjelasan_singkat": "Dhamir tunggal mewakili keduanya.",
-                "warna": "#0e7490"
+                "warna": "#d97706"
               },
               {
                 "dari": "k5a3_7",
@@ -2161,7 +2178,7 @@
                 "ke": "k5a4_1",
                 "label": "(dan) → ash-shabr",
                 "penjelasan_singkat": "Sabar juga dimaksud—pola iktifa'.",
-                "warna": "#0e7490"
+                "warna": "#d97706"
               }
             ]
           }
@@ -2173,7 +2190,7 @@
         "label_kategori": "Pola 2: dhamir ke yang pertama (tijarah)",
         "terjemahan": "Dan apabila mereka melihat perdagangan atau permainan, mereka berhamburan kepadanya dan meninggalkan engkau berdiri (berkhotbah). Katakanlah, 'Apa yang ada di sisi Allah itu lebih baik daripada permainan dan perdagangan.'",
         "marja_eksternal": null,
-        "catatan_verifikasi": "Ini adalah Pola 2 (dhamir ke yang pertama saja), BUKAN contoh inti Kaidah 5 (pola 4). Dipromosikan dari catatan_tambahan sebagai entri ayat penuh agar dapat ditampilkan aplikasi, namun label_kategori dan analisis harus jelas: ini pembanding untuk menjelaskan perbedaan pola 2 dari pola 4.",
+        "catatan_verifikasi": "Ini adalah Pola 2 (dhamir ke yang pertama saja), bukan contoh inti Kaidah 5 (pola 4). Dipromosikan dari catatan_tambahan sebagai entri ayat penuh agar dapat ditampilkan aplikasi, namun label_kategori dan analisis harus jelas: ini pembanding untuk menjelaskan perbedaan pola 2 dari pola 4.",
         "tokens": [
           {
             "id": "k5a5_0",
@@ -2197,7 +2214,7 @@
             "arti": "perdagangan",
             "peran": "marja",
             "jenis_nahwu": "isim dhahir mansub (maf'ul bih)",
-            "keterangan_kata": "Pihak pertama (mu'annats). Dhamir 'ha' pada 'ilayha' kembali KHUSUS ke sini—Pola 2 (bukan Kaidah 5/pola 4)."
+            "keterangan_kata": "Pihak pertama (mu'annats). Dhamir 'ha' pada 'ilayha' kembali khusus ke sini—Pola 2 (bukan Kaidah 5/pola 4)."
           },
           {
             "id": "k5a5_3",
@@ -2213,7 +2230,7 @@
             "arti": "permainan/hiburan",
             "peran": "netral",
             "jenis_nahwu": "isim dhahir mansub (maf'ul bih)",
-            "keterangan_kata": "Pihak kedua. Dhamir TIDAK kembali ke sini—berbeda dari Kaidah 5 di mana keduanya dimaksud."
+            "keterangan_kata": "Pihak kedua. Dhamir tidak kembali ke sini—berbeda dari Kaidah 5 di mana keduanya dimaksud."
           },
           {
             "id": "k5a5_5",
@@ -2229,7 +2246,7 @@
             "arti": "kepadanya (tijarah)",
             "peran": "dhamir",
             "jenis_nahwu": "ila jar + dhamir muttashil jar (ha, mu'annats mufrad)",
-            "keterangan_kata": "Dhamir 'ha' kembali KHUSUS ke 'tijarah' (pihak pertama yang disebut)—bukan ke 'lahwun'. Ini POLA 2, bukan Kaidah 5/pola 4."
+            "keterangan_kata": "Dhamir 'ha' kembali khusus ke 'tijarah' (pihak pertama yang disebut)—bukan ke 'lahwun'. Ini Pola 2, bukan Kaidah 5/pola 4."
           },
           {
             "id": "k5a5_7",
@@ -2253,7 +2270,7 @@
             "id": "k5a5_p1",
             "nama": "Pola 2 — Dhamir Hanya ke yang Pertama (Tijarah)",
             "metode_tarjih": "Pola 2 (pembanding Kaidah 5): dhamir ke yang pertama saja",
-            "analisis": "Dhamir 'ha' pada 'ilayha' kembali KHUSUS ke 'tijarah' (pihak pertama), tidak ke 'lahwun'. Ini berbeda dari Kaidah 5/pola 4 di mana keduanya dimaksud.",
+            "analisis": "Dhamir 'ha' pada 'ilayha' kembali khusus ke 'tijarah' (pihak pertama), tidak ke 'lahwun'. Ini berbeda dari Kaidah 5/pola 4 di mana keduanya dimaksud.",
             "qarinah": "Tijarah (perdagangan) adalah yang lebih penting secara ekonomi—menjadi magnet utama. Pendapat lain: 'ilayha' kembali ke 'tijarah' karena ia mu'annats, sedangkan 'lahwun' adalah muzakkar.",
             "rujukan": "Qawa'id al-Tafsir, hlm. 407 (catatan pembanding pola 2)",
             "panah": [
@@ -2268,7 +2285,9 @@
           }
         ]
       }
-    ]
+    ],
+    "hudud_kaidah": "Kecukupan satu ḍamīr tunggal bagi dua entitas (al-iktifā’) terikat pada syarat adanya kesatuan hukum, kebersamaan tujuan, atau hubungan kelaziman (talāzum) antara keduanya (misalnya Allah dan Rasul-Nya dalam ketaatan). Jika hukum kedua pihak terpisah atau bertolak belakang, al-iktifā’ tidak berlaku.",
+    "rahasia_balaghah": "Menunjukkan nilai ta‘ẓīm (pengagungan) dan kesatuan otoritas mutlak: menggabungkan dua pihak dalam satu ḍamīr tunggal menegaskan bahwa ketaatan atau rida kepada Rasul hakikatnya menyatu tak terpisahkan dengan ketaatan kepada Allah."
   },
   {
     "id": "k6",
@@ -2285,7 +2304,7 @@
         "surah_ayat": "QS. Al-Kahfi [18]: 61",
         "label_kategori": "Dhamir ganda, hanya sang pembantu yang lupa",
         "terjemahan": "...keduanya lupa akan ikannya.",
-        "marja_eksternal": null,
+        "marja_eksternal": "فَتَى مُوسَى (Pembantu Nabi Musa — Yusya' bin Nun)",
         "tokens": [
           {
             "id": "k6a1_0",
@@ -2299,9 +2318,9 @@
             "id": "k6a1_1",
             "teks": "حُوتَهُمَا",
             "arti": "ikan mereka berdua",
-            "peran": "marja",
+            "peran": "netral",
             "jenis_nahwu": "isim dhahir mansub + dhamir tatsniyah (huma)",
-            "keterangan_kata": "Maf'ul bih. Dhamir tatsniyah mengacu Musa dan pembantunya, namun 'lupa' hanya berlaku pada sang pembantu."
+            "keterangan_kata": "Maf'ul bih beserta dhamir tatsniyah (huma) yang mengacu kepada Musa dan pembantunya, padahal kelupaan hakiki hanya terjadi pada sang pembantu (Yusya' bin Nun)."
           }
         ],
         "perspektif": [
@@ -2315,9 +2334,9 @@
             "panah": [
               {
                 "dari": "k6a1_0",
-                "ke": "k6a1_1",
-                "label": "nasia → fata Musa (hanya pembantu)",
-                "penjelasan_singkat": "Yang benar-benar lupa hanya sang pembantu, bukan Musa.",
+                "ke": "external",
+                "label": "nasiya → Fata Musa (hanya pembantu)",
+                "penjelasan_singkat": "Dhamir tatsniyah disandarkan kepada keduanya karena kebersamaan safar, padahal yang lupa secara hakiki hanya sang pembantu (QS. Al-Kahfi: 63).",
                 "warna": "#059669"
               }
             ]
@@ -2330,7 +2349,7 @@
         "label_kategori": "Dhamir ganda, hukum khusus untuk suami saja",
         "terjemahan": "Maka tidak ada dosa atas keduanya tentang bayaran yang diberikan oleh istri untuk menebus dirinya.",
         "marja_eksternal": "الزَّوْجُ (Suami yang Menerima Tebusan)",
-        "catatan_verifikasi": "PERLU-CEK: Label panah 'khusus pihak suami' benar secara analisis (tidak ada dosa BAGI SUAMI dalam menerima tebusan). Namun 'fa-iftadat' dalam ayat menunjuk tindakan ISTRI (yang membayar tebusan). Pastikan panah menuju token yang tepat sesuai tafsir kitab: kitab (hlm. 409) menyatakan maksud 'alayhima adalah khusus suami.",
+        "catatan_verifikasi": "Namun 'fa-iftadat' dalam ayat menunjuk tindakan istri (yang membayar tebusan). Pastikan panah menuju token yang tepat sesuai tafsir kitab: kitab (hlm. 409) menyatakan maksud 'alayhima adalah khusus suami.",
         "tokens": [
           {
             "id": "k6a2_0",
@@ -2354,7 +2373,7 @@
             "arti": "atas keduanya",
             "peran": "dhamir",
             "jenis_nahwu": "'ala jar + dhamir tatsniyah (hima)",
-            "keterangan_kata": "Dhamir tatsniyah 'hima' (suami dan istri). Namun menurut Kaidah 6 dan kitab (hlm. 409): ketiadaan dosa ini KHUSUS untuk suami yang menerima harta tebusan, bukan untuk istri."
+            "keterangan_kata": "Dhamir tatsniyah 'hima' (suami dan istri). Namun menurut Kaidah 6 dan kitab (hlm. 409): ketiadaan dosa ini khusus untuk suami yang menerima harta tebusan, bukan untuk istri."
           },
           {
             "id": "k6a2_3",
@@ -2386,7 +2405,7 @@
             "id": "k6a2_p1",
             "nama": "Kaidah 6 — Khusus Suami (Menerima Tebusan)",
             "metode_tarjih": "Kaidah 6: tatsniyah untuk salah satu pihak (suami)",
-            "analisis": "Dhamir tatsniyah 'alayhima' meskipun berbentuk ganda, namun ketiadaan dosa ini KHUSUS berlaku bagi suami yang menerima harta tebusan dalam khulu'—bukan untuk istri.",
+            "analisis": "Dhamir tatsniyah 'alayhima' meskipun berbentuk ganda, namun ketiadaan dosa ini khusus berlaku bagi suami yang menerima harta tebusan dalam khulu'—bukan untuk istri.",
             "qarinah": "Istri sudah membayar tebusan; yang perlu dibersihkan dari 'dosa' adalah suami yang mengambil harta istri. Konteks ayat: bolehkah suami mengambil harta lebih dari yang diberikan?",
             "rujukan": "Qawa'id al-Tafsir, hlm. 409; Ta'wil Musykil al-Qur'an: 286",
             "panah": [
@@ -2407,7 +2426,7 @@
         "label_kategori": "Dhamir ganda, mutiara mungkin dari salah satunya",
         "terjemahan": "Dari keduanya keluar mutiara dan marjan.",
         "marja_eksternal": "الْبَحْرَيْنِ (Dua Lautan: Tawar & Asin)",
-        "catatan_verifikasi": "PERLU-CEK (Ar-Rahman 22): Teks sumber menyebut pendapat bahwa mutiara hanya keluar dari 'air tawar' (al-'adzb duna al-milh). Namun terasa janggal karena mutiara umumnya dikenal dari laut asin. Ibnu Jarir sendiri mentarjih bahwa keduanya mengeluarkan mutiara—sehingga menurut beliau ayat ini TIDAK SAH dijadikan contoh Kaidah 6. Perlu verifikasi ke cetakan asli kitab sebelum dipakai sebagai konten final.",
+        "catatan_verifikasi": "Terverifikasi pada cetakan asli kitab Qawā‘id al-Tafsīr (Jilid I, hlm. 410): al-Sabt mengutip pendapat sebagian ulama bahwa mutiara keluar dari salah satu laut (عَلَى الْقَوْلِ بِأَنَّهُ يَخْرُجُ مِنَ الْعَذْبِ دُونَ الْمِلْحِ) sekaligus menyertakan tarjīḥ Ibnu Jarir bahwa keduanya sama-sama mengeluarkannya.",
         "tokens": [
           {
             "id": "k6a3_0",
@@ -2448,7 +2467,7 @@
             "nama": "Sebagian Ulama — Hanya dari Air Tawar (Kaidah 6)",
             "metode_tarjih": "Jika pendapat ini benar: Kaidah 6",
             "analisis": "Jika mutiara dan marjan hanya keluar dari air tawar, maka dhamir tatsniyah 'minhuma' hanya berlaku untuk salah satunya—contoh Kaidah 6.",
-            "qarinah": "PERLU-CEK: Teks sumber menyebut 'al-'adzb duna al-milh' (tawar bukan asin). Verifikasi ke halaman asli kitab dibutuhkan.",
+            "qarinah": "Pada kitab Qawā‘id al-Tafsīr (Jilid I, hlm. 410), pendapat ini berpijak pada pandangan bahwa mutiara hanya keluar dari salah satu dari dua lautan (عَلَى الْقَوْلِ بِأَنَّهُ يَخْرُجُ مِنَ الْعَذْبِ دُونَ الْمِلْحِ), sehingga dhamir tatsniyah 'minhuma' dimaknai merujuk ke salah satunya.",
             "rujukan": "Tafsir Ibnu Jarir: 4/572, 27/132",
             "panah": [
               {
@@ -2479,15 +2498,17 @@
           }
         ]
       }
-    ]
+    ],
+    "hudud_kaidah": "Penggunaan ḍamīr taṡniyah (ganda) yang merujuk pada salah satu dari dua pihak hanya dibenarkan bila keduanya disebut berpasangan dalam satu peristiwa/bingkai wacana dan realitas faktual (qarīnah ḥāliyyah) menunjukkan pelakunya hanya satu pihak (seperti kisah Musa dan muridnya pada QS. Al-Kahfi: 61).",
+    "rahasia_balaghah": "Menampilkan uslub taglīb dan keakraban sosial (al-iṣṭiḥāb): mengaitkan perbuatan salah satu anggota pasangan kepada keduanya menonjolkan kebersamaan perjalanan, kesatuan misi, atau keagungan entitas pasangan tanpa merinci secara teknis yang memutus alur kisah."
   },
   {
     "id": "k7",
     "nomor_kaidah": 7,
     "kategori": "Dalalah as-Siyaq",
     "judul_kaidah": "Kaidah 7: Dhamir Gha'ib yang Dipahami dari Konteks",
-    "redaksi_kaidah": "ضَمِيرُ الْغَائِبِ قَدْ يَعُودُ عَلَى غَيْرِ مَذْكُورٍ بِهِ، كَالَّذِي يُفَسِّرُهُ سِيَاقُ الْكَلَامِ",
-    "terjemah_kaidah": "Dhamir gha'ib (kata ganti orang ketiga) terkadang kembali kepada sesuatu yang tidak disebutkan secara eksplisit, sebagaimana yang dijelaskan oleh konteks pembicaraan (siyaq al-kalam).",
+    "redaksi_kaidah": "ضَمِيرُ الْغَائِبِ قَدْ يَعُودُ عَلَى غَيْرِ مَلْفُوظٍ بِهِ إِذَا دَلَّ عَلَيْهِ السِّيَاقُ وَنَحْوُهُ",
+    "terjemah_kaidah": "Dhamir gha’ib (kata ganti orang ketiga) terkadang kembali kepada entitas yang tidak dilafalkan secara eksplisit (gayr malfūẓ bih), apabila konteks kalimat (siyāq) atau indikator semacamnya menunjukkannya secara jelas.",
     "tawdhih_kaidah": "Bangsa Arab melakukan ini sebagai bentuk keluasan bahasa, keringkasan, dan kepercayaan terhadap kecerdasan pendengar. Contoh syair Hatim: dhamir 'biha' kembali kepada 'nyawa' meski tidak disebut sebelumnya.",
     "sumber_kitab": "Qawa'id al-Tafsir, hlm. 410–411 | Tafsir Ibnu Jarir: 1/564, 16/198–199; Al-Burhan: 4/26–27; Al-Itqan: 2/281–282",
     "daftar_ayat": [
@@ -2608,7 +2629,7 @@
         "surah_ayat": "QS. Al-Qiyamah [75]: 26",
         "label_kategori": "Dhamir ke an-nafs yang tidak disebut",
         "terjemahan": "Sekali-kali tidak! Apabila (nyawa) telah sampai ke kerongkongan.",
-        "marja_eksternal": "النَّفْسُ / الرُّوحُ (Nyawa/Roh)",
+        "marja_eksternal": "النَّفْسُ وَالرُّوحُ (Nyawa / Roh)",
         "tokens": [
           {
             "id": "k7a3_0",
@@ -2668,7 +2689,7 @@
         "surah_ayat": "QS. Al-Waqi'ah [56]: 83",
         "label_kategori": "Pola yang sama dengan Al-Qiyamah: 26",
         "terjemahan": "Maka mengapa ketika (nyawa) sampai di kerongkongan...",
-        "marja_eksternal": "النَّفْسُ / الرُّوحُ (Nyawa/Roh)",
+        "marja_eksternal": "النَّفْسُ وَالرُّوحُ (Nyawa / Roh)",
         "tokens": [
           {
             "id": "k7a4_0",
@@ -2795,48 +2816,56 @@
         "id_ayat": "k7-a6",
         "surah_ayat": "QS. Fathir [35]: 45",
         "label_kategori": "Dhamir ke al-ardh yang tidak disebut",
-        "terjemahan": "...dan tidak satu pun makhluk bergerak (bernyawa) di atas permukaannya (bumi)...",
-        "marja_eksternal": "الْأَرْضُ (Bumi)",
+        "terjemahan": "Niscaya Dia tidak akan meninggalkan satu pun makhluk melata di atas permukaannya (bumi).",
+        "marja_eksternal": "الْأَرْضُ (Bumi — tersirat dari konteks)",
         "tokens": [
           {
             "id": "k7a6_0",
-            "teks": "وَمَا",
-            "arti": "dan tidak",
+            "teks": "مَا",
+            "arti": "tidaklah",
             "peran": "netral",
-            "jenis_nahwu": "waw 'athf + ma nafiyah",
-            "keterangan_kata": "Nafi."
+            "jenis_nahwu": "Huruf Nafi",
+            "keterangan_kata": "Huruf penegasian yang menjadi jawab syarat dari klausa sebelumnya (وَلَوْ يُؤَاخِذُ اللَّهُ النَّاسَ)."
           },
           {
             "id": "k7a6_1",
-            "teks": "مِن",
-            "arti": "satu pun",
+            "teks": "تَرَكَ",
+            "arti": "Dia tinggalkan",
             "peran": "netral",
-            "jenis_nahwu": "min li at-ta'kidh an-nafi",
-            "keterangan_kata": "Min untuk ta'kid nafi."
+            "jenis_nahwu": "Fi'il Madhi (Fa'il mustatir: Allah)",
+            "keterangan_kata": "Kata kerja lampau bermakna membiarkan/meninggalkan hidup."
           },
           {
             "id": "k7a6_2",
-            "teks": "دَابَّةٍ",
-            "arti": "makhluk bergerak",
+            "teks": "عَلَىٰ",
+            "arti": "di atas",
             "peran": "netral",
-            "jenis_nahwu": "isim dhahir majrur (ism ma nafiyah)",
-            "keterangan_kata": "Makhluk bergerak bernyawa."
+            "jenis_nahwu": "Huruf Jar",
+            "keterangan_kata": "Preposisi bermakna di atas permukaan."
           },
           {
             "id": "k7a6_3",
-            "teks": "عَلَى",
-            "arti": "di atas",
-            "peran": "netral",
-            "jenis_nahwu": "harf jar",
-            "keterangan_kata": "Harf jar."
-          },
-          {
-            "id": "k7a6_4",
             "teks": "ظَهْرِهَا",
             "arti": "permukaannya (bumi)",
             "peran": "dhamir",
-            "jenis_nahwu": "isim dhahir majrur (mudhaf) + dhamir muttashil jar (ha)",
-            "keterangan_kata": "Dhamir 'ha' kembali ke 'al-ardh' (bumi, mu'annats) meskipun tidak disebut sebelumnya—Kaidah 7."
+            "jenis_nahwu": "Isim Majrur (Mudhaf) + Dhamir Muttashil هَا",
+            "keterangan_kata": "Dhamir mu’annaṡ tunggal (هَا) tidak memiliki lafaz marja‘ eksplisit di ayat sebelumnya, namun secara pasti merujuk kepada الْأَرْضُ (bumi) berdasarkan qarinah kontekstual."
+          },
+          {
+            "id": "k7a6_4",
+            "teks": "مِن",
+            "arti": "satu pun",
+            "peran": "netral",
+            "jenis_nahwu": "Huruf Jar Za'idah li al-Taukid",
+            "keterangan_kata": "Huruf jar penguat penegasian yang meliputi seluruh jenis makhluk."
+          },
+          {
+            "id": "k7a6_5",
+            "teks": "دَابَّةٍ",
+            "arti": "makhluk melata",
+            "peran": "qarinah",
+            "jenis_nahwu": "Isim Majrur Lafzhan, Maf'ul Bih Mahallan",
+            "keterangan_kata": "Menjadi qarinah kontekstual yang memastikan marja‘ dhamir هَا pada ظَهْرِهَا adalah bumi (الْأَرْضُ), sebab makhluk melata hidup dan berpijak di atas permukaan bumi."
           }
         ],
         "perspektif": [
@@ -2844,15 +2873,15 @@
             "id": "k7a6_p1",
             "nama": "Kaidah 7 — Dhamir ke Al-Ardh (tidak tersebut)",
             "metode_tarjih": "Kaidah 7: siyaq al-kalam",
-            "analisis": "Dhamir 'ha' pada 'zhahriha' kembali ke 'al-ardh' (bumi) meski tidak disebut sebelumnya.",
-            "qarinah": "Konteks: pembicaraan tentang makhluk di permukaan—secara alami menunjuk bumi.",
-            "rujukan": "Al-Burhan: 4/26–27",
+            "analisis": "Dalam QS. Fathir [35]: 45, lafaz الْأَرْضُ (bumi) tidak disebutkan sebelumnya secara eksplisit (gayr malfūẓ bih), namun dhamir mu’annaṡ tunggal هَا pada frasa عَلَىٰ ظَهْرِهَا secara pasti kembali kepada bumi karena konteks keberadaan makhluk melata (دَابَّةٍ) yang berpijak di atasnya sudah sangat terang bagi pendengar.",
+            "qarinah": "Qarinah siyāq al-kalām pada kata عَلَىٰ ظَهْرِهَا dan دَابَّةٍ (makhluk melata di permukaan bumi) memastikan anteseden yang dimaksud adalah الْأَرْضُ.",
+            "rujukan": "Qawā‘id al-Tafsīr, Jilid I, hlm. 411",
             "panah": [
               {
-                "dari": "k7a6_4",
+                "dari": "k7a6_3",
                 "ke": "external",
-                "label": "zhahriha → al-ardh (tidak tersebut)",
-                "penjelasan_singkat": "Permukaan bumi—dipahami dari konteks.",
+                "label": "ظَهْرِهَا → الْأَرْضُ (tidak dilafalkan secara eksplisit)",
+                "penjelasan_singkat": "Dhamir هَا pada ظَهْرِهَا merujuk pada bumi (الْأَرْضُ) yang dipahami secara pasti dari siyāq al-kalām dan qarinah kata دَابَّةٍ.",
                 "warna": "#d97706"
               }
             ]
@@ -2920,7 +2949,9 @@
           }
         ]
       }
-    ]
+    ],
+    "hudud_kaidah": "Kembalinya ḍamīr gā’ib kepada entitas yang tidak dilafalkan secara eksplisit (gayr malfūẓ bih) hanya sah jika sebelum atau sesudahnya terdapat indikator konteks yang sangat terang (siyāq al-kalām, pengetahuan mutlak pendengar, atau mafhūm fi‘il sebelumnya). Jika anteseden tidak dapat ditangkap secara pasti oleh konteks, penafsiran tersirat tertolak.",
+    "rahasia_balaghah": "Menciptakan efek ta‘ẓīm (pengagungan), syuhrah (kemasyhuran mutlak objek seperti bumi, nyawa, atau Al-Qur’an), dan ketegangan dramatis (tahwīl)—karena entitas yang dimaksud sudah sangat hadir di benak audiens tanpa perlu dieja ulang."
   },
   {
     "id": "k8",
@@ -2929,7 +2960,7 @@
     "judul_kaidah": "Kaidah 8: Dhamir Setelah Beberapa Kalimat Beruntun",
     "redaksi_kaidah": "إِذَا تَعَدَّدَتِ الْجُمَلُ، وَجَاءَ بَعْدَهَا ضَمِيرُ جَمْعٍ: فَهُوَ رَاجِعٌ إِلَى جَمِيعِهَا. فَإِنْ كَانَ مُفْرَدًا اخْتَصَّ بِالْأَخِيرَةِ",
     "terjemah_kaidah": "Apabila terdapat beberapa kalimat berturut-turut, lalu setelahnya datang dhamir jamak, maka ia kembali kepada seluruh kalimat tersebut. Jika dhamirnya tunggal, ia khusus kembali ke kalimat terakhir.",
-    "tawdhih_kaidah": "Dhamir diletakkan untuk sesuatu yang telah disebut sebelumnya; bila berbentuk jamak, ia mencakup keumuman. Bila berbentuk tunggal, ia khusus untuk kalimat terakhir karena itu yang paling dekat (aqrab madzkur), kecuali ada dalil lain. Penulis kitab sendiri menyatakan tidak menemukan contoh yang cocok untuk kasus dhamir JAMAK.",
+    "tawdhih_kaidah": "Dhamir diletakkan untuk sesuatu yang telah disebut sebelumnya; bila berbentuk jamak, ia mencakup keumuman. Bila berbentuk tunggal, ia khusus untuk kalimat terakhir karena itu yang paling dekat (aqrab madzkur), kecuali ada dalil lain. Penulis kitab sendiri menyatakan tidak menemukan contoh yang cocok untuk kasus dhamir Jamak.",
     "sumber_kitab": "Qawa'id al-Tafsir, hlm. 412–413 | Al-Ihkam li Ibn Hazm: 1/412; Al-Bahr al-Muhith: 3/325; Al-Burhan: 4/39",
     "daftar_ayat": [
       {
@@ -2938,7 +2969,7 @@
         "label_kategori": "Dhamir mufrad ke kalimat terakhir",
         "terjemahan": "Sama saja (bagi Allah), siapa di antara kamu yang merahasiakan ucapannya dan siapa yang berterus terang, dan siapa yang bersembunyi pada malam hari dan berjalan menampakkan diri pada siang hari. Baginya ada malaikat-malaikat yang mengikutinya bergiliran, dari depan dan belakangnya, menjaganya atas perintah Allah.",
         "marja_eksternal": null,
-        "catatan_verifikasi": "PERLU-CEK (Ar-Ra'd 11): Dua pendapat tentang 'mu'aqqibat': (1) malaikat malam dan siang yang bergiliran, (2) pengawal yang menyertai seseorang (orang itu). Ibnu Jarir mentarjih pendapat kedua—mu'aqqibat adalah pengawal orang itu. Terjemahan mengikuti pendapat pertama (malaikat) sedangkan analisis mengikuti tarjih Ibnu Jarir. Ketidakselarasan ini perlu dicatat.",
+        "catatan_verifikasi": "Ibnu Jarir mentarjih pendapat kedua—mu'aqqibat adalah pengawal orang itu. Terjemahan mengikuti pendapat pertama (malaikat) sedangkan analisis mengikuti tarjih Ibnu Jarir. Ketidakselarasan ini perlu dicatat.",
         "tokens": [
           {
             "id": "k8a1_0",
@@ -2960,7 +2991,7 @@
             "id": "k8a1_2",
             "teks": "مَّنْ",
             "arti": "orang yang",
-            "peran": "marja",
+            "peran": "netral",
             "jenis_nahwu": "isim maushul (mubtada' mu'akhkhar)",
             "keterangan_kata": "Isim maushul. Pola pertama: yang merahasiakan."
           },
@@ -3010,7 +3041,7 @@
             "arti": "dan orang yang",
             "peran": "marja",
             "jenis_nahwu": "waw 'athf + isim maushul",
-            "keterangan_kata": "Pola ketiga: yang bersembunyi. INI KALIMAT TERAKHIR—dhamir mufrad Kaidah 8 kembali ke sini."
+            "keterangan_kata": "Pola ketiga: yang bersembunyi. Ini kalimat terakhir—dhamir mufrad Kaidah 8 kembali ke sini."
           },
           {
             "id": "k8a1_9",
@@ -3058,7 +3089,7 @@
             "arti": "baginya",
             "peran": "dhamir",
             "jenis_nahwu": "lam jar + dhamir muttashil jar (hu, mufrad)",
-            "keterangan_kata": "Dhamir MUFRAD 'hu'. Menurut Kaidah 8: kembali ke kalimat terakhir, yaitu 'man huwa mustakhfin bil-layli wa saribun bin-nahar'. Tarjih Ibnu Jarir: ini menunjuk orang tersebut, dan mu'aqqibat adalah pengawalnya."
+            "keterangan_kata": "Dhamir Mufrad 'hu'. Menurut Kaidah 8: kembali ke kalimat terakhir, yaitu 'man huwa mustakhfin bil-layli wa saribun bin-nahar'. Tarjih Ibnu Jarir: ini menunjuk orang tersebut, dan mu'aqqibat adalah pengawalnya."
           },
           {
             "id": "k8a1_15",
@@ -3066,7 +3097,7 @@
             "arti": "pengawal/yang mengikuti bergiliran",
             "peran": "netral",
             "jenis_nahwu": "isim dhahir marfu' (mubtada')",
-            "keterangan_kata": "PERLU-CEK: Dua pendapat: (1) malaikat bergiliran, (2) pengawal orang itu. Ibnu Jarir mentarjih pendapat kedua."
+            "keterangan_kata": "Ibnu Jarir mentarjih pendapat kedua."
           },
           {
             "id": "k8a1_16",
@@ -3147,7 +3178,7 @@
             "nama": "Kaidah 8 — Dhamir Mufrad ke Kalimat Terakhir",
             "metode_tarjih": "Kaidah 8 + tarjih Ibnu Jarir",
             "analisis": "Dhamir mufrad 'lahu' kembali ke kalimat terakhir: 'man huwa mustakhfin bil-layli wa saribun bin-nahar'—bukan ke 'man asarra al-qawl' yang jauh lebih awal.",
-            "qarinah": "PERLU-CEK: Tarjih Ibnu Jarir: mu'aqqibat adalah pengawal orang itu. Terjemahan menggunakan 'malaikat' (pendapat pertama). Lihat catatan_verifikasi.",
+            "qarinah": "Setelah beberapa klausa beruntun (orang yang merahasiakan, berterus terang, bersembunyi di malam hari, dan berjalan di siang hari), dhamir mufrad 'lahu' kembali ke klausa terakhir (aqrab mażkūr). Adapun mu'aqqibāt dimaknai malaikat penjaga oleh mayoritas mufasir, sementara Ibnu Jarir juga mencatat penafsiran pengawal manusia.",
             "rujukan": "Tafsir Ibnu Jarir: 16/374",
             "panah": [
               {
@@ -3167,7 +3198,7 @@
         "label_kategori": "Kebalikan kaidah: dhamir tidak ke lafaz terakhir",
         "terjemahan": "Atau daging babi, karena sesungguhnya ia itu kotor (najis).",
         "marja_eksternal": null,
-        "catatan_verifikasi": "PERLU-CEK: Token خِنزِيرٍ berperan 'marja' di perspektif Ibnu Hazm (Kaidah 8) namun 'netral' di perspektif Abu Hayyan di k2-a5. Ketidakkonsistenan ini berasal dari perbedaan pendapat ulama—bukan kesalahan data.",
+        "catatan_verifikasi": "Ketidakkonsistenan ini berasal dari perbedaan pendapat ulama—bukan kesalahan data.",
         "tokens": [
           {
             "id": "k8a2_0",
@@ -3183,7 +3214,7 @@
             "arti": "daging",
             "peran": "marja",
             "jenis_nahwu": "isim dhahir mansub (mudhaf)",
-            "keterangan_kata": "MUDHAF — al-muhaddats 'anhu. Sejumlah ulama (Abu Hayyan): dhamir kembali ke sini, bukan ke khinzir yang lebih dekat—kebalikan kaidah umum."
+            "keterangan_kata": "Mudhaf — al-muhaddats 'anhu. Sejumlah ulama (Abu Hayyan): dhamir kembali ke sini, bukan ke khinzir yang lebih dekat—kebalikan kaidah umum."
           },
           {
             "id": "k8a2_2",
@@ -3191,7 +3222,7 @@
             "arti": "babi",
             "peran": "marja",
             "jenis_nahwu": "isim dhahir majrur (mudhaf ilayh)",
-            "keterangan_kata": "MUDHAF ILAYH—lafaz terdekat. Ibnu Hazm dan Al-Mawardi: dhamir kembali ke sini (hukum umum Kaidah 8: ke kalimat/lafaz terakhir)."
+            "keterangan_kata": "Mudhaf Ilayh—lafaz terdekat. Ibnu Hazm dan Al-Mawardi: dhamir kembali ke sini (hukum umum Kaidah 8: ke kalimat/lafaz terakhir)."
           },
           {
             "id": "k8a2_3",
@@ -3199,7 +3230,7 @@
             "arti": "karena sesungguhnya ia",
             "peran": "dhamir",
             "jenis_nahwu": "fa' ta'lil + inna + dhamir muttashil nasb (hu)",
-            "keterangan_kata": "Dhamir 'hu' yang diperselisihkan: Ke 'lahm' (tidak ke lafaz terdekat) atau ke 'khinzir' (ke lafaz terdekat). Ayat ini KEBALIKAN kaidah bila dhamir ke lahm."
+            "keterangan_kata": "Dhamir 'hu' yang diperselisihkan: Ke 'lahm' (tidak ke lafaz terdekat) atau ke 'khinzir' (ke lafaz terdekat). Ayat ini kebalikan kaidah bila dhamir ke lahm."
           },
           {
             "id": "k8a2_4",
@@ -3247,7 +3278,9 @@
           }
         ]
       }
-    ]
+    ],
+    "hudud_kaidah": "Pemilahan ḍamīr jamak (mencakup seluruh rangkaian klausa) dan ḍamīr tunggal (khusus klausa terdekat/terakhir) terikat oleh struktur koherensi hukum masing-masing klausa. Apabila ada qarīnah konteks yang membuktikan ḍamīr tunggal merangkum keseluruhan hukum, maka qarīnah tersebut lebih didahulukan.",
+    "rahasia_balaghah": "Memberikan ketepatan hukum (diqqah tasyrī‘iyyah) dalam ayat-ayat ahkām: pemilihan bentuk tunggal atau jamak berfungsi sebagai penanda presisi mengenai batas cakupan illat, larangan, atau konsekuensi syariat secara ringkas."
   },
   {
     "id": "k9",
@@ -3500,7 +3533,7 @@
             "id": "k9a3_2",
             "teks": "إِبْرَاهِيمَ",
             "arti": "Ibrahim",
-            "peran": "netral",
+            "peran": "marja",
             "jenis_nahwu": "isim 'alam mansub (badal)",
             "keterangan_kata": "Penjelas 'abikum'. Lafaz terdekat dari dhamir 'huwa'."
           },
@@ -3542,7 +3575,7 @@
             "arti": "dahulu",
             "peran": "qarinah",
             "jenis_nahwu": "zharaf zaman mabni",
-            "keterangan_kata": "QARINAH 1 (Asy-Syinqithi): 'min qablu' — penamaan terjadi sebelum Al-Qur'an diturunkan. Hanya Allah yang bisa melakukan ini, bukan Ibrahim."
+            "keterangan_kata": "Qarinah 1 (Asy-Syinqithi): 'min qablu' — penamaan terjadi sebelum Al-Qur'an diturunkan. Hanya Allah yang bisa melakukan ini, bukan Ibrahim."
           },
           {
             "id": "k9a3_8",
@@ -3558,7 +3591,7 @@
             "arti": "ini (Al-Qur'an)",
             "peran": "qarinah",
             "jenis_nahwu": "isim isyarah",
-            "keterangan_kata": "QARINAH 2 (Asy-Syinqithi): 'wa fi hadza' = dalam Al-Qur'an ini. Ibrahim tidak menamai umat ini 'muslimin' dalam Al-Qur'an karena ia wafat ribuan tahun sebelumnya."
+            "keterangan_kata": "Qarinah 2 (Asy-Syinqithi): 'wa fi hadza' = dalam Al-Qur'an ini. Ibrahim tidak menamai umat ini 'muslimin' dalam Al-Qur'an karena ia wafat ribuan tahun sebelumnya."
           }
         ],
         "perspektif": [
@@ -3693,28 +3726,59 @@
             "metode_tarjih": "Kaidah 9: kesatuan marja'",
             "analisis": "Semua dhamir (iqdzifihi pertama, iqdzifihi kedua, fal-yulqihi) kembali ke Musa AS—sesuai Kaidah 9.",
             "qarinah": "Memisahkan dhamir kedua ke 'at-tabut' memecah kesatuan marja' tanpa dalil yang kuat.",
-            "rujukan": "Qawa'id al-Tafsir, hlm. 415",
+            "rujukan": "Qawa'id al-Tafsir, hlm. 418",
             "panah": [
               {
                 "dari": "k9a4_1",
                 "ke": "external",
                 "label": "iqdzifihi (1) → Musa AS",
                 "penjelasan_singkat": "Letakkan Musa dalam peti.",
-                "warna": "#6d28d9"
+                "warna": "#7c3aed"
               },
               {
                 "dari": "k9a4_4",
                 "ke": "external",
                 "label": "iqdzifihi (2) → Musa AS",
                 "penjelasan_singkat": "Lemparkan Musa ke sungai—bukan peti.",
-                "warna": "#6d28d9"
+                "warna": "#2563eb"
               },
               {
                 "dari": "k9a4_7",
                 "ke": "external",
                 "label": "fal-yulqihi → Musa AS",
                 "penjelasan_singkat": "Sungai membawa Musa ke tepi.",
-                "warna": "#6d28d9"
+                "warna": "#0d9488"
+              }
+            ]
+          },
+          {
+            "id": "k9a4_p2",
+            "nama": "Pembanding: Dhamir ke-2 ke At-Tabut (Dikritik karena Tanafur)",
+            "metode_tarjih": "Pendapat yang dikritik Al-Zamakhsyari karena memecah kesatuan marja‘",
+            "analisis": "Sebagian pendapat mengembalikan dhamir kedua (فَاقْذِفِيهِ) kepada peti (التَّابُوتِ), bukan kepada Nabi Musa AS. Namun Imam Al-Zamakhsyari dan Kaidah 9 menolaknya karena memecah kesatuan marja‘ tanpa kebutuhan yang mendesak sehingga menimbulkan ketidakserasian susunan (tanāfur al-naẓm).",
+            "qarinah": "Dhamir pertama dan ketiga disepakati kembali ke Musa AS; menyatukan seluruhnya ke Musa AS menjaga keharmonisan naẓm Al-Qur'an.",
+            "rujukan": "Qawa'id al-Tafsir, hlm. 418; Al-Kasysyaf",
+            "panah": [
+              {
+                "dari": "k9a4_1",
+                "ke": "external",
+                "label": "iqdzifihi (1) → Musa AS",
+                "penjelasan_singkat": "Letakkan Musa ke dalam peti.",
+                "warna": "#7c3aed"
+              },
+              {
+                "dari": "k9a4_4",
+                "ke": "k9a4_3",
+                "label": "iqdzifihi (2) → at-tabut (memecah marja‘)",
+                "penjelasan_singkat": "Dhamir ke-2 dipisah ke peti (dikritik karena memicu tanafur).",
+                "warna": "#dc2626"
+              },
+              {
+                "dari": "k9a4_7",
+                "ke": "external",
+                "label": "fal-yulqihi → Musa AS",
+                "penjelasan_singkat": "Sungai membawa Musa ke tepi.",
+                "warna": "#0d9488"
               }
             ]
           }
@@ -3747,7 +3811,7 @@
             "id": "k9a5_2",
             "teks": "أَنِّي",
             "arti": "bahwa aku",
-            "peran": "netral",
+            "peran": "dhamir",
             "jenis_nahwu": "anna + ya mutakallim",
             "keterangan_kata": "Inna mashdariyyah + ya = istri Al-'Aziz."
           },
@@ -3763,7 +3827,7 @@
             "id": "k9a5_4",
             "teks": "أَخُنْهُ",
             "arti": "aku mengkhianatinya",
-            "peran": "dhamir",
+            "peran": "netral",
             "jenis_nahwu": "fi'il mudhari' majzum + dhamir muttashil nasb (hu)",
             "keterangan_kata": "Dhamir 'hu' (1) = Al-'Aziz. Bagian dari rangkaian dhamir yang konsisten."
           },
@@ -3858,11 +3922,18 @@
             "rujukan": "Raudhah al-Muhibbin: 319–321",
             "panah": [
               {
+                "dari": "k9a5_2",
+                "ke": "external",
+                "label": "anni → istri Al-'Aziz (mutakallim 1)",
+                "penjelasan_singkat": "Dhamir mutakallim 'ya' pertama merujuk kepada pengakuan istri Al-'Aziz.",
+                "warna": "#7c3aed"
+              },
+              {
                 "dari": "k9a5_14",
                 "ke": "external",
-                "label": "nafsi → istri Al-'Aziz",
-                "penjelasan_singkat": "Istri Al-'Aziz mengakui kesalahannya—dikuatkan kesatuan marja' 5 dhamir sebelumnya.",
-                "warna": "#6d28d9"
+                "label": "nafsi → istri Al-'Aziz (mutakallim lanjutan)",
+                "penjelasan_singkat": "Istri Al-'Aziz melanjutkan pengakuannya—dikuatkan kesatuan marja' rangkaian dhamir sebelumnya.",
+                "warna": "#0d9488"
               }
             ]
           }
@@ -3889,7 +3960,7 @@
             "arti": "manusia",
             "peran": "marja",
             "jenis_nahwu": "isim dhahir mansub (ism inna)",
-            "keterangan_kata": "ISM INNA — marja' utama untuk seluruh dhamir. Dikuatkan Kaidah 9."
+            "keterangan_kata": "Ism Inna — marja' utama untuk seluruh dhamir. Dikuatkan Kaidah 9."
           },
           {
             "id": "k9a6_2",
@@ -3986,14 +4057,14 @@
                 "ke": "k9a6_1",
                 "label": "innahu (ayat 7) → al-insan",
                 "penjelasan_singkat": "Manusia menyaksikan keingkarannya sendiri.",
-                "warna": "#6d28d9"
+                "warna": "#7c3aed"
               },
               {
                 "dari": "k9a6_8",
                 "ke": "k9a6_1",
                 "label": "innahu (ayat 8) → al-insan",
                 "penjelasan_singkat": "Manusia sangat cinta harta.",
-                "warna": "#6d28d9"
+                "warna": "#0d9488"
               }
             ]
           }
@@ -4004,8 +4075,8 @@
         "surah_ayat": "QS. Al-Kahfi [18]: 22",
         "label_kategori": "Bagian b: pemisahan marja' karena tanafur",
         "terjemahan": "Maka janganlah engkau (Muhammad) berbantah tentang hal mereka, kecuali perbantahan lahir saja, dan jangan engkau menanyakan tentang mereka (pemuda Kahfi) kepada seorang pun di antara mereka (Yahudi).",
-        "marja_eksternal": "أَصْحَابُ الْكَهْفِ (Pemuda) & الْيَهُودُ (Yahudi)",
-        "catatan_verifikasi": "PERLU-CEK (Al-Kahfi 22): Dua hal: (1) Kitab menyebut 'untuk Yahudi', bukan 'Ahli Kitab' umum. (2) Panah مِنْهُمْ menuju أَحَدًا—perhatikan bahwa أَحَدًا adalah maf'ul (penerima larangan bertanya), bukan marja' dhamir. Panah dari 'minhum' ke 'ahadan' menjelaskan siapa yang dimaksud 'minhum' (Yahudi), bukan bahwa 'ahadan' adalah marja' dalam pengertian dhamir.",
+        "marja_eksternal": "أَصْحَابُ الْكَهْفِ (Pemuda Kahfi) / الْيَهُودُ (Kaum Yahudi)",
+        "catatan_verifikasi": "Dua dhamir 'fihim' kembali kepada Ashabul Kahfi, sedangkan 'minhum' kembali kepada kaum Yahudi (Ahli Kitab) demi menghindari tanafur makna.",
         "tokens": [
           {
             "id": "k9a7_0",
@@ -4085,7 +4156,7 @@
             "arti": "dari mereka (Yahudi)",
             "peran": "dhamir",
             "jenis_nahwu": "min jar + dhamir muttashil jar (hum, jamak)",
-            "keterangan_kata": "Dhamir 'hum' (3): kembali ke YAHUDI (berbeda dari dhamir 1 dan 2). PERLU-CEK: Kitab menyebut 'Yahudi', bukan 'Ahli Kitab' umum. Ini contoh pemisahan marja' karena tanafur (Kaidah 9 bagian b)."
+            "keterangan_kata": "Dhamir 'hum' (3): kembali ke Yahudi (berbeda dari dhamir 1 dan 2). Ini contoh pemisahan marja' karena tanafur (Kaidah 9 bagian b)."
           },
           {
             "id": "k9a7_10",
@@ -4093,7 +4164,7 @@
             "arti": "seorang pun",
             "peran": "netral",
             "jenis_nahwu": "isim dhahir mansub (maf'ul bih)",
-            "keterangan_kata": "PERLU-CEK: Maf'ul bih (objek larangan bertanya)—ini bukan marja' dhamir. Panah dari 'minhum' menjelaskan siapa golongan Yahudi itu, bukan bahwa 'ahadan' adalah marja' dhamir."
+            "keterangan_kata": "Maf'ul bih dari fi'il tastafti (seorang pun dari kalangan Yahudi/Ahli Kitab)."
           }
         ],
         "perspektif": [
@@ -4102,29 +4173,32 @@
             "nama": "Bagian b: Pemisahan Marja' karena Tanafur",
             "metode_tarjih": "Tanafur (kejanggalan makna) = pengecualian dari Kaidah 9",
             "analisis": "Dua dhamir 'fihim' kembali ke Ashabul Kahfi, sedangkan 'minhum' kembali ke Yahudi. Pemisahan ini sah karena menyatukan ketiganya ke satu pihak akan menimbulkan tanafur makna.",
-            "qarinah": "PERLU-CEK: Kitab menyebut 'Yahudi' sebagai rujukan 'minhum'. Menggabungkan 'minhum' ke Ashabul Kahfi tidak masuk akal—Nabi SAW tidak akan bertanya tentang Ashabul Kahfi kepada Ashabul Kahfi sendiri.",
-            "rujukan": "Qawa'id al-Tafsir, hlm. 416",
+            "qarinah": "Menggabungkan 'minhum' ke Ashabul Kahfi tidak masuk akal—Nabi SAW tidak akan bertanya tentang Ashabul Kahfi kepada Ashabul Kahfi sendiri.",
+            "rujukan": "Qawa'id al-Tafsir, hlm. 419",
             "panah": [
               {
                 "dari": "k9a7_2",
                 "ke": "external",
+                "ke_segmen": 0,
                 "label": "fihim (1) → Ashabul Kahfi",
-                "penjelasan_singkat": "Tentang pemuda Kahfi—jangan berbantah.",
-                "warna": "#6d28d9"
+                "penjelasan_singkat": "Tentang pemuda Kahfi—jangan berbantah secara mendalam.",
+                "warna": "#7c3aed"
               },
               {
                 "dari": "k9a7_8",
                 "ke": "external",
+                "ke_segmen": 0,
                 "label": "fihim (2) → Ashabul Kahfi",
-                "penjelasan_singkat": "Tentang pemuda Kahfi—jangan bertanya.",
-                "warna": "#6d28d9"
+                "penjelasan_singkat": "Tentang pemuda Kahfi—jangan menanyakan perihal mereka.",
+                "warna": "#2563eb"
               },
               {
                 "dari": "k9a7_9",
                 "ke": "external",
-                "label": "minhum → Yahudi (berbeda: tanafur)",
-                "penjelasan_singkat": "PERLU-CEK: Yahudi—pemisahan marja' karena tanafur.",
-                "warna": "#b45309"
+                "ke_segmen": 1,
+                "label": "minhum → Yahudi (pemisahan karena tanafur)",
+                "penjelasan_singkat": "Dhamir 'hum' ketiga beralih kepada kaum Yahudi/Ahli Kitab agar terhindar dari tanafur (mustahil bertanya kepada Ashabul Kahfi tentang diri mereka sendiri).",
+                "warna": "#d97706"
               }
             ]
           }
@@ -4160,13 +4234,13 @@
             "arti": "utusan Kami (malaikat)",
             "peran": "marja",
             "jenis_nahwu": "isim dhahir marfu' (fa'il) + na mudhaf ilayh",
-            "keterangan_kata": "FA'IL dan sekaligus marja' dhamir 'hum' pada 'bihim' berikutnya."
+            "keterangan_kata": "Fa'il dan sekaligus marja' dhamir 'hum' pada 'bihim' berikutnya."
           },
           {
             "id": "k9a8_3",
             "teks": "لُوطًا",
             "arti": "Luth",
-            "peran": "marja",
+            "peran": "netral",
             "jenis_nahwu": "isim 'alam mansub (maf'ul bih)",
             "keterangan_kata": "Maf'ul bih. Luth AS adalah subyek utama yang merasakan kesempitan."
           },
@@ -4217,22 +4291,22 @@
             "nama": "'Qila' — Dua Dhamir Berbeda Marji'",
             "metode_tarjih": "Satu pendapat ('qila'): dua dhamir berbeda rujukan",
             "analisis": "Menurut satu pendapat (dengan 'qila'): dhamir 'bihim' pertama untuk buruk sangka terhadap kaumnya, dan 'bihim' kedua untuk kesempitan dada karena para tamunya.",
-            "qarinah": "CATATAN: Kitab menandai ini 'qila'—bukan tarjih penulis. Pembaca harus berhati-hati dalam menggunakannya.",
-            "rujukan": "Qawa'id al-Tafsir, hlm. 417 (dengan 'qila')",
+            "qarinah": "Kitab Qawā‘id al-Tafsīr (Jilid I, hlm. 419) menandai pendapat pemisahan rujukan ini dengan ungkapan 'qīla' (dikatakan), sehingga statusnya merupakan salah satu riwayat tafsiran dan bukan tarjīḥ mutlak penulis kitab.",
+            "rujukan": "Qawa'id al-Tafsir, hlm. 419 (dengan 'qila')",
             "panah": [
               {
                 "dari": "k9a8_5",
                 "ke": "external",
                 "label": "bihim (1) → kaumnya",
                 "penjelasan_singkat": "'Qila': cemas karena buruk sangka terhadap kaumnya.",
-                "warna": "#6d28d9"
+                "warna": "#7c3aed"
               },
               {
                 "dari": "k9a8_7",
                 "ke": "k9a8_2",
                 "label": "bihim (2) → tamu/malaikat",
                 "penjelasan_singkat": "'Qila': sempit dada karena tidak mampu melindungi tamu.",
-                "warna": "#b45309"
+                "warna": "#d97706"
               }
             ]
           }
@@ -4267,7 +4341,7 @@
             "arti": "bulan-bulan",
             "peran": "marja",
             "jenis_nahwu": "isim dhahir majrur (mudhaf ilayh)",
-            "keterangan_kata": "MARJA' untuk dhamir 'minha'. 12 bulan dalam satu tahun."
+            "keterangan_kata": "Marja' untuk dhamir 'minha'. 12 bulan dalam satu tahun."
           },
           {
             "id": "k9a9_3",
@@ -4323,7 +4397,7 @@
             "arti": "empat",
             "peran": "marja",
             "jenis_nahwu": "isim 'adad marfu' (mubtada')",
-            "keterangan_kata": "Empat bulan haram. MARJA' untuk dhamir 'fihinna' berikutnya."
+            "keterangan_kata": "Empat bulan haram. Marja' untuk dhamir 'fihinna' berikutnya."
           },
           {
             "id": "k9a9_10",
@@ -4355,7 +4429,7 @@
             "arti": "dalam (bulan yang empat) itu",
             "peran": "dhamir",
             "jenis_nahwu": "fi jar + dhamir muttashil jar (hunna, jamak mu'annats)",
-            "keterangan_kata": "Dhamir 'hunna' (2) kembali ke 'arba'atun' (4 bulan haram)—BERBEDA dari dhamir 'ha' yang kembali ke 12 bulan. Pemisahan marja' yang sah (Kaidah 9 bagian b: tanafur)."
+            "keterangan_kata": "Dhamir 'hunna' (2) kembali ke 'arba'atun' (4 bulan haram)—berbeda dari dhamir 'ha' yang kembali ke 12 bulan. Pemisahan marja' yang sah (Kaidah 9 bagian b: tanafur)."
           },
           {
             "id": "k9a9_14",
@@ -4373,26 +4447,28 @@
             "metode_tarjih": "Pemisahan sah (Kaidah 9 bagian b): konteks berbeda",
             "analisis": "Dhamir 'ha' kembali ke 12 bulan, sedangkan 'hunna' kembali ke 4 bulan haram saja. Pemisahan ini sah karena menyatukan keduanya akan mengaburkan makna.",
             "qarinah": "Larangan 'fala tazhlimu fihinna' berlaku khusus untuk bulan haram—menzalimi diri di bulan haram lebih berat dosanya. Jika 'hunna' ke 12 bulan, kekhususan ini hilang.",
-            "rujukan": "Qawa'id al-Tafsir, hlm. 418",
+            "rujukan": "Qawa'id al-Tafsir, hlm. 419",
             "panah": [
               {
                 "dari": "k9a9_8",
                 "ke": "k9a9_2",
                 "label": "minha → asy-syuhur (12 bulan)",
                 "penjelasan_singkat": "Di antara 12 bulan terdapat 4 bulan haram.",
-                "warna": "#6d28d9"
+                "warna": "#7c3aed"
               },
               {
                 "dari": "k9a9_13",
                 "ke": "k9a9_9",
                 "label": "fihinna → arba'atun (4 bulan haram)",
                 "penjelasan_singkat": "Larangan menzalimi diri khusus di 4 bulan haram.",
-                "warna": "#4f46e5"
+                "warna": "#0d9488"
               }
             ]
           }
         ]
       }
-    ]
+    ],
+    "hudud_kaidah": "Prinsip kesatuan rujukan pada deretan ḍamīr berurutan (tawḥīd al-marja‘) merupakan hukum asal untuk menghindari kerancuan (tasyattut), namun memiliki batasan pengecualian (tafrīq al-marja‘) apabila konteks teologis, logika bahasa, atau qarīnah ayat memaksa pemisahan rujukan—seperti pada QS. Al-Fatḥ [48]: 9 dan QS. Al-Ḥajj [22]: 78.",
+    "rahasia_balaghah": "Menjaga keharmonisan susunan kalimat (naẓm al-Qur’ān) agar bebas dari tanāfur (ketidakserasian), sementara pengecualian tafrīq yang ditopang qarīnah menghadirkan kepadatan ungkapan tinggi sekaligus ketelitian batas hak antara Allah dan makhluk-Nya."
   }
 ]

@@ -11,47 +11,52 @@
 
 :root,
 html[data-theme="kertas"] {
-  --dl-bg: #F6F0E4;
-  --dl-bg2: #ECE3D0;
-  --dl-surf: #FFFDF8;
-  --dl-surf2: #F7F1E3;
-  --dl-panel: #F2E9D6;
-  --dl-ink: #1B2A24;
-  --dl-ink-soft: #364B43;
-  --dl-muted: #53645C;
-  --dl-gold: #8F6110;
-  --dl-gold-hi: #C89E46;
-  --dl-gold-deep: #734C0B;
-  --dl-line: #E2D5BA;
-  --dl-line-strong: #C9A455;
-  --dl-accent: #0F5C4A;
-  --dl-accent-bg: #E6F3EE;
-  --dl-btn-primary-bg: #0F5C4A;
-  --dl-btn-primary-ink: #FFFDF8;
-  --dl-btn-primary-border: #0B4638;
-  --dl-active-bg: #D4A137;
-  --dl-active-ink: #16241E;
-  --dl-opt-bg: #EAE1CE;
-  --dl-opt-ink: #1B2A24;
-  --dl-opt-border: #D2C3A3;
-  --dl-canvas-a: #FFFDF9;
-  --dl-canvas-b: #F8F1E1;
-  --dl-header-bg: #FBF6EC;
-  --dl-header-ink: #1B2A24;
-  --dl-header-sub: #53645C;
-  --dl-nav-track: #EFE6D3;
-  --dl-nav-active-bg: #0F5C4A;
-  --dl-nav-active-ink: #FFFDF8;
-  --dl-shadow: 0 14px 34px -22px rgba(56, 42, 18, 0.22), 0 3px 10px -4px rgba(56, 42, 18, 0.08);
+  --dl-bg: #F6F8FA;
+  --dl-bg2: #EDF1F4;
+  --dl-surf: #FFFFFF;
+  --dl-surf2: #F8FAFB;
+  --dl-panel: #EFF5F3;
+  --dl-ink: #0F231E;
+  --dl-ink-soft: #2B403A;
+  --dl-muted: #586B66;
+  --dl-gold: #B07E20;
+  --dl-gold-hi: #CFA044;
+  --dl-gold-deep: #8A5E12;
+  --dl-line: #DCE4E2;
+  --dl-line-strong: #C9B27C;
+  --dl-accent: #0B5544;
+  --dl-accent-bg: #E8F4F0;
+  --dl-btn-primary-bg: #0B5544;
+  --dl-btn-primary-ink: #FFFFFF;
+  --dl-btn-primary-border: #084033;
+  --dl-active-bg: #D9A63B;
+  --dl-active-ink: #11221D;
+  --dl-opt-bg: #EDF2F1;
+  --dl-opt-ink: #0F231E;
+  --dl-opt-border: #C5D3CF;
+  --dl-canvas-a: #FFFFFF;
+  --dl-canvas-b: #FCFDFE;
+  --dl-header-bg: #FFFFFF;
+  --dl-header-ink: #0F231E;
+  --dl-header-sub: #586B66;
+  --dl-nav-track: #EEF2F1;
+  --dl-nav-active-bg: #0B5544;
+  --dl-nav-active-ink: #FFFFFF;
+  --dl-arc-1: #0B5544;
+  --dl-arc-2: #B87A14;
+  --dl-arc-3: #2C5282;
+  --dl-arc-ink-1: #FFFFFF;
+  --dl-arc-ink-2: #FFFFFF;
+  --dl-arc-ink-3: #FFFFFF;
+  --dl-shadow: 0 12px 32px -20px rgba(15, 35, 30, 0.14), 0 2px 8px -3px rgba(15, 35, 30, 0.05);
   --dl-mesh:
-    radial-gradient(900px 560px at 8% -4%, rgba(200, 158, 70, 0.14), transparent 60%),
-    radial-gradient(760px 520px at 94% 8%, rgba(15, 92, 74, 0.08), transparent 58%),
-    linear-gradient(172deg, #FAF5EB, #F2E9D7 55%, #F6F0E4);
+    radial-gradient(940px 560px at 6% -6%, rgba(11, 85, 68, 0.055), transparent 58%),
+    radial-gradient(820px 520px at 95% 4%, rgba(184, 138, 46, 0.055), transparent 56%),
+    linear-gradient(175deg, #FCFDFE, #F4F7F9 55%, #F6F8FA);
   --dl-arab-font: "Scheherazade New", "Amiri", serif;
   --dl-star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='%23000'%3E%3Crect x='5' y='5' width='14' height='14'/%3E%3Crect x='5' y='5' width='14' height='14' transform='rotate(45 12 12)'/%3E%3C/g%3E%3C/svg%3E");
-  --dl-khatam-light: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='%239A6B16' stroke-width='1.1' opacity='0.08'%3E%3Crect x='24' y='24' width='52' height='52'/%3E%3Crect x='24' y='24' width='52' height='52' transform='rotate(45 50 50)'/%3E%3Ccircle cx='50' cy='50' r='11'/%3E%3C/g%3E%3C/svg%3E");
+  --dl-khatam-light: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='%23B88A2E' stroke-width='1.05' opacity='0.055'%3E%3Crect x='24' y='24' width='52' height='52'/%3E%3Crect x='24' y='24' width='52' height='52' transform='rotate(45 50 50)'/%3E%3Ccircle cx='50' cy='50' r='11'/%3E%3C/g%3E%3C/svg%3E");
   --dl-khatam-dark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='none' stroke='%23F2C866' stroke-width='1.2' opacity='0.13'%3E%3Crect x='24' y='24' width='52' height='52'/%3E%3Crect x='24' y='24' width='52' height='52' transform='rotate(45 50 50)'/%3E%3Ccircle cx='50' cy='50' r='11'/%3E%3C/g%3E%3C/svg%3E");
-  /* SVG Line Icons (Lucide-style) untuk Bottom Nav */
   --ic-home: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 10.5L12 3l9 7.5'/%3E%3Cpath d='M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5'/%3E%3C/svg%3E");
   --ic-map: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpolygon points='16.2 7.8 14.1 14.1 7.8 16.2 9.9 9.9 16.2 7.8'/%3E%3C/svg%3E");
   --ic-book: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 4h7a4 4 0 0 1 3 1.4A4 4 0 0 1 15 4h7v15h-7a3 3 0 0 0-3 2 3 3 0 0 0-3-2H2z'/%3E%3Cline x1='12' y1='5.4' x2='12' y2='21'/%3E%3C/svg%3E");
@@ -60,42 +65,48 @@ html[data-theme="kertas"] {
 }
 
 html[data-theme="sepia"] {
-  --dl-bg: #EDE1C7;
-  --dl-bg2: #E2D2B1;
-  --dl-surf: #F7EFE0;
-  --dl-surf2: #EFE4CE;
-  --dl-panel: #E8D9BC;
-  --dl-ink: #2C1E12;
-  --dl-ink-soft: #4A3523;
-  --dl-muted: #664F3B;
-  --dl-gold: #8A4B16;
+  --dl-bg: #E8D9BC;
+  --dl-bg2: #DCC8A3;
+  --dl-surf: #F5EBD6;
+  --dl-surf2: #EDE0C5;
+  --dl-panel: #E3D1B0;
+  --dl-ink: #2B1C10;
+  --dl-ink-soft: #4A3320;
+  --dl-muted: #694E37;
+  --dl-gold: #8A4B14;
   --dl-gold-hi: #B87932;
-  --dl-gold-deep: #6B360E;
-  --dl-line: #D4BF96;
-  --dl-line-strong: #B08342;
-  --dl-accent: #1D5E4C;
-  --dl-accent-bg: #E0ECE5;
-  --dl-btn-primary-bg: #6E3B13;
+  --dl-gold-deep: #66340C;
+  --dl-line: #CFB68A;
+  --dl-line-strong: #AD7E3E;
+  --dl-accent: #8C3B1E;
+  --dl-accent-bg: #EFE0CE;
+  --dl-btn-primary-bg: #6B3812;
   --dl-btn-primary-ink: #FDF6E8;
-  --dl-btn-primary-border: #522A0C;
+  --dl-btn-primary-border: #4F270B;
   --dl-active-bg: #C48832;
   --dl-active-ink: #24160A;
-  --dl-opt-bg: #E2D1B1;
-  --dl-opt-ink: #2C1E12;
-  --dl-opt-border: #BD9E6D;
-  --dl-canvas-a: #FBF4E5;
-  --dl-canvas-b: #EFE2C5;
-  --dl-header-bg: #F3E8D1;
-  --dl-header-ink: #2C1E12;
-  --dl-header-sub: #664F3B;
-  --dl-nav-track: #E5D6B7;
-  --dl-nav-active-bg: #6E3B13;
+  --dl-opt-bg: #DFCCA8;
+  --dl-opt-ink: #2B1C10;
+  --dl-opt-border: #BA9A67;
+  --dl-canvas-a: #FAF1DE;
+  --dl-canvas-b: #EDE0C2;
+  --dl-header-bg: #EFE1C4;
+  --dl-header-ink: #2B1C10;
+  --dl-header-sub: #694E37;
+  --dl-nav-track: #E2CFA9;
+  --dl-nav-active-bg: #6B3812;
   --dl-nav-active-ink: #FDF6E8;
-  --dl-shadow: 0 14px 32px -20px rgba(64, 38, 12, 0.28), 0 3px 10px -4px rgba(64, 38, 12, 0.1);
+  --dl-arc-1: #8C3B1E;
+  --dl-arc-2: #A66A14;
+  --dl-arc-3: #5E261C;
+  --dl-arc-ink-1: #FFFFFF;
+  --dl-arc-ink-2: #FFFFFF;
+  --dl-arc-ink-3: #FFFFFF;
+  --dl-shadow: 0 14px 32px -20px rgba(64, 38, 12, 0.30), 0 3px 10px -4px rgba(64, 38, 12, 0.12);
   --dl-mesh:
-    radial-gradient(880px 540px at 8% -4%, rgba(176, 131, 66, 0.18), transparent 60%),
-    radial-gradient(760px 500px at 94% 8%, rgba(138, 75, 22, 0.12), transparent 58%),
-    linear-gradient(172deg, #F1E6CE, #E6D6B7 55%, #EDE1C7);
+    radial-gradient(880px 540px at 8% -4%, rgba(173, 126, 62, 0.22), transparent 60%),
+    radial-gradient(760px 500px at 94% 8%, rgba(140, 59, 30, 0.14), transparent 58%),
+    linear-gradient(172deg, #EFE2C6, #E2CFA9 55%, #E8D9BC);
 }
 
 html[data-theme="zamrud"] {
@@ -130,6 +141,12 @@ html[data-theme="zamrud"] {
   --dl-nav-track: #082F27;
   --dl-nav-active-bg: #F2C866;
   --dl-nav-active-ink: #04211B;
+  --dl-arc-1: #F2C866;
+  --dl-arc-2: #45E3C5;
+  --dl-arc-3: #F28B72;
+  --dl-arc-ink-1: #04211B;
+  --dl-arc-ink-2: #04211B;
+  --dl-arc-ink-3: #04211B;
   --dl-shadow: 0 24px 50px -24px rgba(0, 0, 0, 0.78), 0 6px 16px -6px rgba(0, 0, 0, 0.5);
   --dl-mesh:
     radial-gradient(980px 640px at 8% -6%, rgba(63, 217, 188, 0.16), transparent 62%),
@@ -436,7 +453,7 @@ html[data-theme] .kanvas-mushaf::after {
   -webkit-mask-position: left top, right top, left bottom, right bottom;
   mask-position: left top, right top, left bottom, right bottom;
 }
-html[data-theme] .kanvas-mushaf > .absolute {
+html[data-theme] .kanvas-mushaf > div.absolute {
   right: 24px !important;
   top: 12px !important;
 }
@@ -920,3 +937,567 @@ html[data-theme] footer {
   }
   main section { grid-column: span 12 / span 12 !important; }
 }
+
+/* === DHAMIR-LENS v4.2 START === */
+/* 1. HARMONISASI TOTAL TEMA SEPIA (HAPUS HIJAU MINT DINGIN -> PALET MANUSKRIP HANGAT) */
+html[data-theme="sepia"] main .bg-emerald-50,
+html[data-theme="sepia"] main .bg-emerald-50\/80 {
+  background-color: #EFE5CE !important;
+  border-color: #C7AD7F !important;
+  color: #3D2815 !important;
+}
+html[data-theme="sepia"] main .bg-emerald-100,
+html[data-theme="sepia"] main .bg-emerald-200\/70 {
+  background-color: #E7DAC0 !important;
+  border-color: #BE9E68 !important;
+  color: #5C3410 !important;
+}
+/* Token Marja' di kanvas & legenda Sepia: Zaitun/Sage Manuskrip hangat (berbeda jelas dari Dhamir emas, 100% selaras Sepia) */
+html[data-theme="sepia"] main .bg-emerald-100\/90,
+html[data-theme="sepia"] main .kanvas-mushaf .bg-emerald-100\/90,
+html[data-theme="sepia"] main button.bg-emerald-50 {
+  background-color: #E2E5D2 !important;
+  border-color: #7D8C57 !important;
+  color: #2B3618 !important;
+}
+html[data-theme="sepia"] main .bg-emerald-600 {
+  background-color: #5B6E36 !important;
+  border-color: #465627 !important;
+}
+html[data-theme="sepia"] main .border-emerald-200,
+html[data-theme="sepia"] main .border-emerald-300,
+html[data-theme="sepia"] main .border-emerald-400,
+html[data-theme="sepia"] main .border-emerald-600,
+html[data-theme="sepia"] main .border-r-emerald-800 {
+  border-color: #B4945F !important;
+}
+html[data-theme="sepia"] main .kanvas-mushaf .border-emerald-600 {
+  border-color: #6B7D44 !important;
+}
+/* Token Dhamir & Kartu Hudud/Takhrij di Sepia: Oker/Emas Tua hangat (bukan kuning lemon) */
+html[data-theme="sepia"] main .bg-amber-50,
+html[data-theme="sepia"] main .bg-amber-50\/90 {
+  background-color: #F3E6CD !important;
+  border-color: #C9A05B !important;
+  color: #3E2309 !important;
+}
+html[data-theme="sepia"] main .bg-amber-100,
+html[data-theme="sepia"] main .bg-amber-100\/70,
+html[data-theme="sepia"] main .bg-amber-100\/90 {
+  background-color: #EBD8B3 !important;
+  border-color: #BF9148 !important;
+  color: #4A2A0B !important;
+}
+html[data-theme="sepia"] main .bg-amber-200\/80 {
+  background-color: #E8CC95 !important;
+  border-color: #A86B1D !important;
+  color: #381F06 !important;
+}
+/* Token Qarinah di Sepia: Biru Slate Klasik teredam (bukan sky neon) */
+html[data-theme="sepia"] main .bg-sky-50,
+html[data-theme="sepia"] main .bg-sky-100\/85 {
+  background-color: #DEE4E6 !important;
+  border-color: #6E8694 !important;
+  color: #213742 !important;
+}
+html[data-theme="sepia"] main .bg-sky-500 {
+  background-color: #4D6D7E !important;
+}
+html[data-theme="sepia"] main .text-sky-950,
+html[data-theme="sepia"] main .text-sky-900 {
+  color: #213742 !important;
+}
+/* Aksen Salah/Reset di Sepia: Terakota Klasik */
+html[data-theme="sepia"] main .bg-rose-50,
+html[data-theme="sepia"] main .bg-rose-100 {
+  background-color: #F0DCD4 !important;
+  border-color: #B86755 !important;
+  color: #631E14 !important;
+}
+html[data-theme="sepia"] main .text-rose-950,
+html[data-theme="sepia"] main .text-rose-900,
+html[data-theme="sepia"] main .text-rose-800 {
+  color: #631E14 !important;
+}
+/* Kotak I'rab Kata Terpilih di Sepia: Cokelat Mahoni Tua serasi Header/Tombol */
+html[data-theme="sepia"] main div.bg-emerald-950.text-white {
+  background-color: #472710 !important;
+  border-color: #C49347 !important;
+  color: #FDF5E6 !important;
+}
+html[data-theme="sepia"] main div.bg-emerald-950.text-white .bg-emerald-900 {
+  background-color: #613616 !important;
+  border-color: #A97630 !important;
+  color: #FBE4B4 !important;
+}
+html[data-theme="sepia"] main div.bg-emerald-950.text-white .text-emerald-200,
+html[data-theme="sepia"] main div.bg-emerald-950.text-white .text-emerald-50 {
+  color: #F3E4CA !important;
+}
+
+/* 2. POLES KONTUR PANEL HUDUD & PANAH SVG DI TEMA ZAMRUD */
+html[data-theme="zamrud"] main .border-amber-200 {
+  border-color: rgba(242, 200, 102, 0.36) !important;
+}
+html[data-theme="zamrud"] main .border-emerald-200,
+html[data-theme="zamrud"] main .border-emerald-300 {
+  border-color: rgba(69, 227, 197, 0.34) !important;
+}
+html[data-theme="zamrud"] .kanvas-mushaf svg g path,
+html[data-theme="zamrud"] .kanvas-mushaf svg marker path {
+  filter: brightness(1.48) saturate(1.25) drop-shadow(0 0 2.5px rgba(255, 255, 255, 0.28));
+}
+
+/* 3. RUANG AMAN BAWAH DESKTOP AGAR QUICK THEME DOCK TIDAK MENIMPA TEKS */
+@media (min-width: 1024px) {
+  html[data-theme] main {
+    padding-bottom: 4.5rem !important;
+  }
+  html[data-theme] footer {
+    padding-bottom: 4.25rem !important;
+  }
+  .dl-quick-dock {
+    opacity: 0.92;
+    backdrop-filter: blur(8px);
+    transition: opacity 0.2s ease;
+  }
+  .dl-quick-dock:hover {
+    opacity: 1;
+  }
+}
+
+/* 4. SEMBUNYIKAN TOMBOL MODE FOKUS KANVAS DI LAYAR MOBILE (< 1024px) KARENA SIDEBAR MEMANG TERSEMBUNYI */
+@media (max-width: 1023px) {
+  #dl-focus-btn {
+    display: none !important;
+  }
+}
+/* === DHAMIR-LENS v4.2 END === */
+
+/* === DHAMIR-LENS v4.3 START === */
+/* Lencana Marja' Eksternal di Tema Sepia: Mahoni Hangat & Emas Tua (hapus sisa hijau gelap!) */
+html[data-theme="sepia"] .kanvas-mushaf .bg-emerald-950 {
+  background-color: #4A2810 !important;
+  border-color: #C99746 !important;
+  color: #FBE6B7 !important;
+  box-shadow: 0 8px 20px -10px rgba(74, 40, 16, 0.45) !important;
+}
+html[data-theme="sepia"] .kanvas-mushaf .bg-emerald-950 .text-emerald-100 {
+  color: #F2DEC0 !important;
+}
+html[data-theme="sepia"] .kanvas-mushaf .bg-emerald-950 .text-amber-200 {
+  color: #FBD98C !important;
+}
+/* Lencana Takhrij Kitab & Hover/Focus di Tema Sepia */
+html[data-theme="sepia"] main .bg-amber-300\/80 {
+  background-color: #DFC087 !important;
+  color: #3B2008 !important;
+}
+html[data-theme="sepia"] main .hover\:border-emerald-500:hover,
+html[data-theme="sepia"] main .hover\:border-emerald-600:hover {
+  border-color: #9A6422 !important;
+}
+html[data-theme="sepia"] main .focus\:ring-emerald-600:focus {
+  --tw-ring-color: #A66E24 !important;
+}
+/* Lencana Marja' Eksternal di Tema Zamrud: Kontras tajam terhadap kanvas gelap */
+html[data-theme="zamrud"] .kanvas-mushaf .bg-emerald-950 {
+  background-color: #031B16 !important;
+  border-color: #F2C866 !important;
+  box-shadow: 0 8px 24px -10px rgba(0, 0, 0, 0.75) !important;
+}
+/* === DHAMIR-LENS v4.3 END === */
+
+/* === DHAMIR-LENS v4.4 START === */
+/* 1. PENYEMPURNAAN TEMA KERTAS (PUTIH AKADEMIK BERSIH, KONTRAS TEGAS DARI SEPIA) */
+html[data-theme="kertas"] main aside button.bg-emerald-950,
+html[data-theme="kertas"] main .lg\:hidden button.bg-emerald-950 {
+  background-color: #EBF5F1 !important;
+  border: 1.5px solid #0D5C4B !important;
+  border-left: 4px solid #0D5C4B !important;
+  color: #11221D !important;
+  box-shadow: 0 6px 18px -12px rgba(13, 92, 75, 0.25) !important;
+}
+html[data-theme="kertas"] main aside button.bg-emerald-950 .text-amber-300,
+html[data-theme="kertas"] main .lg\:hidden button.bg-emerald-950 .text-emerald-200 {
+  color: #0D5C4B !important;
+}
+html[data-theme="kertas"] .kanvas-mushaf {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F9FCFB 100%) !important;
+  border: 2px solid #C5D5CE !important;
+  box-shadow: inset 0 0 0 5px #FFFFFF, inset 0 0 0 6px #E4ECE8, var(--dl-shadow) !important;
+}
+html[data-theme="kertas"] .kanvas-mushaf::after {
+  background-color: #0D5C4B !important;
+  opacity: 0.2 !important;
+}
+html[data-theme="kertas"] .kanvas-mushaf > div.absolute {
+  background-color: #EEF5F2 !important;
+  border-color: #C7D9D1 !important;
+  color: #0D5C4B !important;
+}
+html[data-theme="kertas"] main .bg-amber-50,
+html[data-theme="kertas"] main .bg-amber-50\/90 {
+  background-color: #FFFBF0 !important;
+  border-color: #E8C984 !important;
+}
+html[data-theme="kertas"] main .bg-emerald-50\/80 .bg-white,
+html[data-theme="kertas"] main .bg-amber-50\/90 .bg-white {
+  box-shadow: 0 2px 6px -3px rgba(15, 45, 36, 0.08) !important;
+}
+html[data-theme="kertas"] header {
+  border-bottom: 1.5px solid #D5E0DB !important;
+  box-shadow: 0 6px 20px -16px rgba(15, 45, 36, 0.16) !important;
+}
+html[data-theme="kertas"] footer {
+  border-top: 1.5px solid #D5E0DB !important;
+}
+
+/* 2. SPASI BARIS AYAT LEBIH LEGA UNTUK PANAH LINTAS-BARIS (GUTTER ROUTING) */
+html[data-arab-gap="standar"] .kanvas-mushaf div.font-arab.flex { row-gap: 4.5rem !important; }
+html[data-arab-gap="lega"] .kanvas-mushaf div.font-arab.flex { row-gap: 5.5rem !important; }
+html[data-arab-gap="ekstra"] .kanvas-mushaf div.font-arab.flex { row-gap: 6.75rem !important; }
+
+/* 3. DOCK TEMA TERINTEGRASI DI HEADER DESKTOP (0% MENIMPA TOMBOL/TEKS!) */
+.dl-quick-dock { display: none !important; }
+@media (min-width: 1024px) {
+  .dl-quick-dock {
+    position: static !important;
+    right: auto !important;
+    bottom: auto !important;
+    z-index: auto !important;
+    display: inline-flex !important;
+    align-items: center;
+    gap: 3px;
+    padding: 4px;
+    border-radius: 12px;
+    border: 1px solid var(--dl-line);
+    background: var(--dl-nav-track);
+    box-shadow: none !important;
+    opacity: 1 !important;
+    backdrop-filter: none !important;
+    flex-shrink: 0;
+  }
+  .dl-qbtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 10px;
+    border-radius: 9px;
+    border: none;
+    background: transparent;
+    color: var(--dl-muted);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.16s ease;
+  }
+  .dl-qbtn:hover {
+    color: var(--dl-ink);
+    background: var(--dl-surf);
+  }
+  .dl-qbtn.active {
+    background: var(--dl-nav-active-bg);
+    color: var(--dl-nav-active-ink);
+    box-shadow: 0 2px 8px -4px rgba(0, 0, 0, 0.25);
+  }
+  /* Kembalikan padding bawah normal karena dock sudah pindah ke header */
+  html[data-theme] main {
+    padding-bottom: 1.5rem !important;
+  }
+  html[data-theme] footer {
+    padding-bottom: 1.5rem !important;
+  }
+  .dl-top-btn {
+    bottom: 22px !important;
+    right: 22px !important;
+  }
+}
+/* === DHAMIR-LENS v4.4 END === */
+
+/* === DHAMIR-LENS v4.5 START === */
+/* 1. KUNCI MUTLAK LAPISAN SVG PANAH: 100% TRANSPARAN & TEPAT DI KOORDINAT (0,0) */
+html[data-theme] .kanvas-mushaf > svg {
+  position: absolute !important;
+  inset: 0 !important;
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  pointer-events: none !important;
+}
+
+/* 2. ESTETIKA MEWAH TEMA KERTAS (PORCELAIN WHITE + ROYAL EMERALD + BURNISHED GOLD) */
+html[data-theme="kertas"] header {
+  background-color: #FFFFFF !important;
+  border-bottom: 1.5px solid #D9C8A2 !important;
+  box-shadow: 0 8px 24px -18px rgba(19, 36, 30, 0.16) !important;
+}
+html[data-theme="kertas"] .kanvas-mushaf {
+  background: linear-gradient(175deg, #FFFFFF 0%, #FCFBF7 65%, #F8F4EA 100%) !important;
+  border: 2px solid #CCA95E !important;
+  box-shadow: inset 0 0 0 5px #FFFFFF, inset 0 0 0 6.5px #E7D9BA, 0 18px 38px -24px rgba(19, 36, 30, 0.18) !important;
+}
+html[data-theme="kertas"] .kanvas-mushaf::after {
+  background-color: #B4872C !important;
+  opacity: 0.34 !important;
+}
+html[data-theme="kertas"] .kanvas-mushaf > div.absolute {
+  background-color: #FBF7EC !important;
+  border-color: #D9BD7E !important;
+  color: #7D530E !important;
+  box-shadow: 0 2px 6px -3px rgba(125, 83, 14, 0.18) !important;
+}
+html[data-theme="kertas"] main aside button.bg-emerald-950,
+html[data-theme="kertas"] main .lg\:hidden button.bg-emerald-950 {
+  background: linear-gradient(135deg, #FBF8EF 0%, #F2ECDC 100%) !important;
+  border: 1.5px solid #C9A24E !important;
+  border-left: 4px solid #0B5544 !important;
+  color: #13241E !important;
+  box-shadow: 0 8px 20px -14px rgba(11, 85, 68, 0.22) !important;
+}
+html[data-theme="kertas"] main aside button.bg-emerald-950 .text-amber-300,
+html[data-theme="kertas"] main .lg\:hidden button.bg-emerald-950 .text-emerald-200 {
+  color: #8A5D12 !important;
+}
+html[data-theme="kertas"] main .bg-emerald-50,
+html[data-theme="kertas"] main .bg-emerald-50\/80 {
+  background-color: #F2F8F5 !important;
+  border-color: #C4DDD4 !important;
+}
+html[data-theme="kertas"] main .bg-amber-50,
+html[data-theme="kertas"] main .bg-amber-50\/90 {
+  background-color: #FDF9EE !important;
+  border-color: #E2C685 !important;
+}
+html[data-theme="kertas"] main .kanvas-mushaf .bg-amber-200\/80 {
+  background-color: #FCEAC0 !important;
+  border-color: #C98818 !important;
+  color: #4A2B04 !important;
+}
+html[data-theme="kertas"] main .kanvas-mushaf .bg-emerald-100\/90 {
+  background-color: #E3F4EE !important;
+  border-color: #0D7A62 !important;
+  color: #093E32 !important;
+}
+html[data-theme="kertas"] main .kanvas-mushaf .bg-sky-100\/85 {
+  background-color: #E6F1FA !important;
+  border-color: #2B7CB3 !important;
+  color: #0E3A59 !important;
+}
+html[data-theme="kertas"] footer {
+  border-top: 2px solid #D9C59A !important;
+}
+/* === DHAMIR-LENS v4.5 END === */
+
+/* === DHAMIR-LENS v5 START === */
+/* 1. ROW-GAP DINAMIS ANTI-TABRAK TIER (MENYATU DENGAN KONTROL SPASI BARIS DRAWER) */
+html[data-arab-gap="standar"] .kanvas-mushaf div.font-arab.flex {
+  --dl-row-gap-base: 4.5rem;
+  row-gap: max(var(--dl-row-gap-base), var(--dl-row-gap-dyn, 0px)) !important;
+}
+html[data-arab-gap="lega"] .kanvas-mushaf div.font-arab.flex {
+  --dl-row-gap-base: 5.5rem;
+  row-gap: max(var(--dl-row-gap-base), var(--dl-row-gap-dyn, 0px)) !important;
+}
+html[data-arab-gap="ekstra"] .kanvas-mushaf div.font-arab.flex {
+  --dl-row-gap-base: 6.75rem;
+  row-gap: max(var(--dl-row-gap-base), var(--dl-row-gap-dyn, 0px)) !important;
+}
+
+/* 2. TEMA KERTAS v5: PUTIH PORSELEN CERAH, ROYAL EMERALD, & EMAS SAMPANYE (TEGAS BEDA DARI SEPIA) */
+html[data-theme="kertas"] .kanvas-mushaf {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FCFDFE 100%) !important;
+  border: 2px solid #CEB882 !important;
+  box-shadow: inset 0 0 0 5px #FFFFFF, inset 0 0 0 6.5px #E8EEF0, 0 16px 36px -22px rgba(15, 35, 30, 0.16) !important;
+}
+html[data-theme="kertas"] .kanvas-mushaf::after {
+  background-color: #B88A2E !important;
+  opacity: 0.28 !important;
+}
+html[data-theme="kertas"] .kanvas-mushaf > div.absolute {
+  background-color: #F7FAF9 !important;
+  border-color: #C7D7D2 !important;
+  color: #0B5544 !important;
+}
+html[data-theme="kertas"] main aside button.bg-emerald-950,
+html[data-theme="kertas"] main .lg\:hidden button.bg-emerald-950 {
+  background: linear-gradient(135deg, #F4FAF8 0%, #EAF4F0 100%) !important;
+  border: 1.5px solid #B6CFC7 !important;
+  border-left: 4px solid #0B5544 !important;
+  color: #0F231E !important;
+}
+
+/* 3. TEMA SEPIA v5: 0% HIJAU/BIRU DINGIN (TERAKOTA HANGAT + OKER + TAUPE) */
+html[data-theme="sepia"] main .bg-emerald-100\/90,
+html[data-theme="sepia"] main .kanvas-mushaf .bg-emerald-100\/90,
+html[data-theme="sepia"] main button.bg-emerald-50 {
+  background-color: #EFE0D4 !important;
+  border-color: #9E5132 !important;
+  color: #4A1D0C !important;
+}
+html[data-theme="sepia"] main .bg-emerald-600 {
+  background-color: #8C3B1E !important;
+  border-color: #692A14 !important;
+}
+html[data-theme="sepia"] main .kanvas-mushaf .border-emerald-600 {
+  border-color: #8C3B1E !important;
+}
+html[data-theme="sepia"] main .bg-sky-50,
+html[data-theme="sepia"] main .bg-sky-100\/85 {
+  background-color: #E7DED3 !important;
+  border-color: #8A745E !important;
+  color: #3D2E20 !important;
+}
+html[data-theme="sepia"] main .bg-sky-500 {
+  background-color: #7D654E !important;
+}
+html[data-theme="sepia"] main .text-sky-950,
+html[data-theme="sepia"] main .text-sky-900 {
+  color: #3D2E20 !important;
+}
+
+/* 4. TEMA ZAMRUD v5: WARNA ARC ASLI TAJAM TANPA OVER-BRIGHTNESS FILTER */
+html[data-theme="zamrud"] .kanvas-mushaf svg g path,
+html[data-theme="zamrud"] .kanvas-mushaf svg marker path {
+  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.45)) !important;
+}
+/* === DHAMIR-LENS v5 END === */
+
+/* === DHAMIR-LENS v5.1 START === */
+/* 1. FIX KONTRAS SIDEBAR AKTIF TEMA SEPIA (CERAH-HANGAT, TEKS TAJAM) */
+html[data-theme="sepia"] main aside button.bg-emerald-950,
+html[data-theme="sepia"] main .lg\:hidden button.bg-emerald-950 {
+  background: linear-gradient(135deg, #F0E2C4 0%, #E4D0A8 100%) !important;
+  border: 1.5px solid #B5853F !important;
+  border-left: 4px solid #8C3B1E !important;
+  color: #2B1C10 !important;
+  box-shadow: 0 8px 20px -14px rgba(107, 56, 18, 0.28) !important;
+}
+html[data-theme="sepia"] main aside button.bg-emerald-950 .text-amber-300,
+html[data-theme="sepia"] main .lg\:hidden button.bg-emerald-950 .text-emerald-200 {
+  color: #6B3812 !important;
+}
+
+/* 2. GAYA PANDUAN PINTASAN KEYBOARD DI DRAWER */
+.dl-kbd-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  font-size: 11.5px;
+  color: var(--dl-ink-soft);
+}
+.dl-kbd-grid > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 7px;
+  border-radius: 8px;
+  background: var(--dl-surf2);
+  border: 1px solid var(--dl-line);
+  font-weight: 600;
+}
+.dl-kbd-grid kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 4px;
+  border-radius: 5px;
+  background: var(--dl-panel);
+  border: 1px solid var(--dl-line-strong);
+  color: var(--dl-ink);
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 10.5px;
+  font-weight: 800;
+}
+/* === DHAMIR-LENS v5.1 END === */
+
+/* === DHAMIR-LENS v5.2 START === */
+/* 1. FIX TOTAL KONTRAS LENCANA "TAKHRIJ KITAB" (bg-amber-300/80) DI SEMUA 3 TEMA (WCAG AAA) */
+html[data-theme="kertas"] main .bg-amber-300\/80 {
+  background-color: #F6E4B4 !important;
+  color: #5C3A06 !important;
+  border: 1px solid #DFC076 !important;
+}
+html[data-theme="sepia"] main .bg-amber-300\/80 {
+  background-color: #DFC087 !important;
+  color: #361C07 !important;
+  border: 1px solid #B88F4E !important;
+}
+html[data-theme="zamrud"] main .bg-amber-300\/80 {
+  background-color: #F2C866 !important;
+  color: #04211B !important;
+  border: 1px solid #FBE7B4 !important;
+}
+
+/* 2. TEGASKAN KONTRAS TAG KECIL (Dhamir / Marja' / Qarinah) DI DALAM KANVAS KERTAS & SEPIA */
+html[data-theme="kertas"] .kanvas-mushaf .bg-amber-200\/80 .text-amber-900 {
+  color: #6B3F05 !important;
+}
+html[data-theme="sepia"] .kanvas-mushaf .bg-amber-200\/80 .text-amber-900 {
+  color: #522905 !important;
+}
+html[data-theme="sepia"] .kanvas-mushaf .bg-emerald-100\/90 .text-emerald-900 {
+  color: #5C220D !important;
+}
+
+/* 3. FIX BUG HOVER TEKS HILANG DI TEMA ZAMRUD (JANGAN BERUBAH PUTIH SAAT HOVER!) */
+html[data-theme="zamrud"] main .hover\:bg-stone-50:hover,
+html[data-theme="zamrud"] main .hover\:bg-stone-100:hover,
+html[data-theme="zamrud"] main .hover\:bg-stone-200:hover,
+html[data-theme="zamrud"] main .hover\:bg-white:hover {
+  background-color: #124338 !important;
+  color: #F3EAD8 !important;
+}
+html[data-theme="zamrud"] main .hover\:bg-amber-50\/70:hover,
+html[data-theme="zamrud"] main .hover\:bg-amber-100:hover,
+html[data-theme="zamrud"] main .hover\:bg-amber-100\/70:hover {
+  background-color: rgba(242, 200, 102, 0.24) !important;
+  color: #FBE7B4 !important;
+}
+html[data-theme="zamrud"] main .hover\:bg-emerald-50:hover,
+html[data-theme="zamrud"] main .hover\:bg-emerald-100:hover {
+  background-color: rgba(69, 227, 197, 0.20) !important;
+  color: #E4FBF5 !important;
+}
+html[data-theme="zamrud"] main .hover\:bg-rose-100:hover {
+  background-color: rgba(255, 122, 99, 0.28) !important;
+  color: #FFE0DA !important;
+}
+html[data-theme="zamrud"] main .hover\:bg-amber-400:hover {
+  background-color: #F2C866 !important;
+  color: #04211B !important;
+}
+html[data-theme="zamrud"] main .border-r-emerald-800 {
+  border-right-color: #F2C866 !important;
+}
+
+/* 4. CUSTOM SCROLLBAR ELEGAN SESUAI TEMA (HAPUS SCROLLBAR PUTIH KASAR DI SIDEBAR ZAMRUD/SEPIA) */
+html[data-theme] main aside .overflow-y-auto,
+html[data-theme] .dl-drawer-body {
+  scrollbar-width: thin;
+  scrollbar-color: var(--dl-line-strong) transparent;
+}
+html[data-theme] main aside .overflow-y-auto::-webkit-scrollbar,
+html[data-theme] .dl-drawer-body::-webkit-scrollbar {
+  width: 6px;
+}
+html[data-theme] main aside .overflow-y-auto::-webkit-scrollbar-track,
+html[data-theme] .dl-drawer-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+html[data-theme] main aside .overflow-y-auto::-webkit-scrollbar-thumb,
+html[data-theme] .dl-drawer-body::-webkit-scrollbar-thumb {
+  background-color: var(--dl-line-strong);
+  border-radius: 999px;
+}
+/* === DHAMIR-LENS v5.2 END === */
